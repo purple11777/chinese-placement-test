@@ -1,6 +1,6 @@
 # 🇨🇳 Chinese Placement Test - 10 Day Challenge
 
-A web-based Chinese language placement test application for Lynbrook High School students, featuring 10 progressive test sets with automatic progress tracking.
+A web-based **Level 4** Chinese language placement test application for Lynbrook High School students, featuring 10 progressive test sets with automatic progress tracking.
 
 ## 🌐 Live Demo
 
@@ -9,7 +9,15 @@ A web-based Chinese language placement test application for Lynbrook High School
 
 ## 📋 Overview
 
-This application provides a structured 10-day Chinese language assessment program. Each day contains a unique set of practice questions covering different proficiency levels and topics, helping students assess their Chinese language proficiency for proper class placement.
+This application provides a structured 10-day Chinese language assessment program at **Level 4 (Advanced Intermediate)** difficulty. Each day contains a unique set of practice questions covering different topics with complex reading passages, advanced grammar patterns, and writing exercises, helping students assess their Chinese language proficiency for proper class placement.
+
+**Target Level:** Level 4 (Advanced Intermediate)
+**Question Types:**
+- 阅读理解 (Reading Comprehension) - Complex passages requiring inference
+- 词汇辨析 (Vocabulary) - Synonyms, idioms, contextual usage
+- 语法填空 (Grammar) - Advanced sentence patterns
+- 改错 (Error Correction) - Identify and fix mistakes
+- 造句 (Writing) - Construct sentences with specific patterns
 
 ## ✨ Features
 
@@ -22,35 +30,35 @@ This application provides a structured 10-day Chinese language assessment progra
 
 ## 🎓 Curriculum
 
-### Day 1: Fundamentals
-Basic greetings (你好, 再见, 谢谢), Numbers 1-10, Common characters (人, 大, 小, 中)
+### Day 1: 阅读理解与语法 (Reading Comprehension & Grammar)
+网络使用、传统节日、环境保护 | 关联词：因为...所以, 虽然...但是 | 近义词辨析
 
-### Day 2: Personal Introduction
-Self-introduction phrases, Family members (爸爸, 妈妈, 哥哥, 姐姐), Personal pronouns (我, 你, 他/她)
+### Day 2: 词汇运用与句式 (Vocabulary & Sentence Patterns)
+课外活动讨论 | 词汇：在...前提下, 反而, 兼顾 | 改错练习 | 造句：不但...反而
 
-### Day 3: Common Verbs & Actions
-Essential verbs (是, 有, 去, 来, 做), Present tense sentences, Basic sentence patterns
+### Day 3: 科技与生活 (Technology and Life)
+人工智能、社交媒体 | 词汇：深刻, 拥抱, 适度, 取代 | 句式：一方面...另一方面
 
-### Day 4: Numbers & Time
-Numbers 11-100, Telling time (几点?), Days of the week / months
+### Day 4: 教育与学习方法 (Education and Learning Methods)
+学习方法、批判性思维 | 词汇：死记硬背, 灵活, 盲目 | 句式：只有...才, 远比
 
-### Day 5: Food & Daily Life
-Food vocabulary (米饭, 面条, 水果), Daily activities (吃饭, 睡觉, 学习), Common objects (书, 笔, 电脑)
+### Day 5: 传统文化 (Traditional Culture)
+传统节日、书法艺术 | 词汇：蕴含, 象征, 陶冶情操 | 句式：不仅...更, 即使...也
 
-### Day 6: Grammar Fundamentals
-Basic sentence structure (Subject-Verb-Object), Question words (什么, 谁, 哪里, 怎么), Negation (不, 没有)
+### Day 6: 健康与运动 (Health and Sports)
+运动健康、饮食习惯 | 词汇：缓解, 体魄, 至关重要 | 句式：从...角度来看, 无论...都
 
-### Day 7: Reading Comprehension
-Short passages (3-5 sentences), Context-based vocabulary, Character recognition in context
+### Day 7: 人际关系 (Interpersonal Relationships)
+人际交往、团队合作 | 词汇：倾听, 指责, 达成共识 | 句式：只有...才, 不是...而是
 
-### Day 8: Intermediate Grammar
-Past tense marker (了), Measure words (个, 本, 杯), Adjective usage
+### Day 8: 环保与社会责任 (Environmental Protection and Social Responsibility)
+环境保护、志愿服务 | 词汇：子孙后代, 看似, 担当, 弱势群体 | 句式：不仅...更
 
-### Day 9: Complex Structures
-Compound sentences, Conjunctions (和, 但是, 因为), Time expressions (before/after)
+### Day 9: 理想与未来 (Ideals and Future)
+理想目标、追求梦想 | 词汇：空想, 追梦, 脚踏实地 | 句式：不是...而是, 即使...也
 
-### Day 10: Comprehensive Assessment
-Mixed topics from Days 1-9, Varying difficulty levels, Final placement evaluation
+### Day 10: 综合测试 (Comprehensive Test)
+阅读方法、创新思维、时间管理 | 混合题型 | 综合运用各种句式和词汇
 
 ## 🚀 Getting Started
 
