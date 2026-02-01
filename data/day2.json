@@ -1,111 +1,111 @@
 {
   "day": 2,
-  "title": "Day 2 - Personal Introduction & Family",
+  "title": "Day 2 - 词汇运用与句式 (Vocabulary & Sentence Patterns)",
   "questions": [
     {
       "id": 1,
-      "type": "multiple-choice",
-      "question": "What does '我' mean?",
-      "options": ["You", "I/me", "He", "She"],
+      "type": "reading",
+      "passage": "现在，越来越多的学生在学习之余参加各种课外活动。有些人认为，课外活动可以帮助学生发展兴趣、提高能力，也能让学生学会时间管理；但也有人觉得，活动太多会影响学习成绩，让学生感到压力过大。我认为，课外活动本身并没有好坏之分，关键在于是否合理安排时间。如果学生能够在完成学业的前提下参加活动，不但不会影响成绩，反而能提高效率；相反，如果为了活动而忽视学习，就可能得不偿失。",
+      "question": "有些人为什么支持学生参加课外活动？（选择最全面的答案）",
+      "options": ["可以放松心情", "可以发展兴趣、提高能力、学会时间管理", "可以认识朋友", "可以离开学校"],
       "correct": 1
     },
     {
       "id": 2,
-      "type": "multiple-choice",
-      "question": "How do you say 'father' in Chinese?",
-      "options": ["妈妈", "爸爸", "哥哥", "弟弟"],
+      "type": "reading",
+      "passage": "现在，越来越多的学生在学习之余参加各种课外活动。有些人认为，课外活动可以帮助学生发展兴趣、提高能力，也能让学生学会时间管理；但也有人觉得，活动太多会影响学习成绩，让学生感到压力过大。我认为，课外活动本身并没有好坏之分，关键在于是否合理安排时间。如果学生能够在完成学业的前提下参加活动，不但不会影响成绩，反而能提高效率；相反，如果为了活动而忽视学习，就可能得不偿失。",
+      "question": "有些人反对的主要原因是什么？",
+      "options": ["活动太贵", "活动太多会影响学习，压力过大", "活动太无聊", "活动太危险"],
       "correct": 1
     },
     {
       "id": 3,
-      "type": "multiple-choice",
-      "question": "What does '你' mean?",
-      "options": ["I", "You", "He", "We"],
-      "correct": 1
+      "type": "reading",
+      "passage": "现在，越来越多的学生在学习之余参加各种课外活动。有些人认为，课外活动可以帮助学生发展兴趣、提高能力，也能让学生学会时间管理；但也有人觉得，活动太多会影响学习成绩，让学生感到压力过大。我认为，课外活动本身并没有好坏之分，关键在于是否合理安排时间。如果学生能够在完成学业的前提下参加活动，不但不会影响成绩，反而能提高效率；相反，如果为了活动而忽视学习，就可能得不偿失。",
+      "question": "作者对课外活动的态度是什么？",
+      "options": ["完全支持", "完全反对", "关键在于合理安排时间", "无所谓"],
+      "correct": 2
     },
     {
       "id": 4,
       "type": "multiple-choice",
-      "question": "Which means 'mother'?",
-      "options": ["爸爸", "妈妈", "姐姐", "妹妹"],
-      "correct": 1
+      "question": "选词填空：______ 学生合理安排时间，______ 可以兼顾学习和活动。",
+      "options": ["不仅...而且...", "虽然...但是...", "如果...就...", "因为...所以..."],
+      "correct": 2
     },
     {
       "id": 5,
       "type": "multiple-choice",
-      "question": "What is '他' in English?",
-      "options": ["She", "He", "They", "It"],
+      "question": "选词填空：______ 课外活动很有意义，______ 也不能影响学习。",
+      "options": ["不仅...而且...", "虽然...但是...", "如果...就...", "只要...就..."],
       "correct": 1
     },
     {
       "id": 6,
       "type": "multiple-choice",
-      "question": "How do you say 'older brother'?",
-      "options": ["弟弟", "哥哥", "姐姐", "妹妹"],
-      "correct": 1
+      "question": "改错：他参加很多活动，结果影响了他学习成绩。（找出错误部分）",
+      "options": ["'参加很多'应改为'参加了很多'", "'他学习成绩'应改为'他的学习成绩'", "两处都有错误", "没有错误"],
+      "correct": 2
     },
     {
       "id": 7,
-      "type": "multiple-choice",
-      "question": "What does '她' mean?",
-      "options": ["He", "She", "You", "I"],
-      "correct": 1
+      "type": "writing",
+      "question": "改正：我觉得这个问题值得我们去讨论它。（写出正确句子）",
+      "answer": ""
     },
     {
       "id": 8,
       "type": "multiple-choice",
-      "question": "Which means 'older sister'?",
-      "options": ["妹妹", "弟弟", "姐姐", "哥哥"],
-      "correct": 2
+      "question": ""在...前提下"的意思是：",
+      "options": ["在...之前", "在...条件下", "在...之后", "在...旁边"],
+      "correct": 1
     },
     {
       "id": 9,
       "type": "multiple-choice",
-      "question": "What does '我叫...' mean?",
-      "options": ["I am...", "My name is...", "I like...", "I want..."],
+      "question": ""反而"的作用是：",
+      "options": ["表示因果", "表示转折，结果与预期相反", "表示并列", "表示递进"],
       "correct": 1
     },
     {
       "id": 10,
       "type": "multiple-choice",
-      "question": "How do you say 'younger brother'?",
-      "options": ["哥哥", "弟弟", "姐姐", "妹妹"],
+      "question": ""兼顾"的意思是：",
+      "options": ["只顾一边", "同时照顾到两方面", "完全不顾", "偶尔顾及"],
       "correct": 1
     },
     {
       "id": 11,
-      "type": "reading",
-      "passage": "我叫小明。我有一个哥哥和一个妹妹。",
-      "question": "How many siblings does 小明 have?",
-      "options": ["1", "2", "3", "None"],
-      "correct": 1
+      "type": "writing",
+      "question": "用"不但...反而..."造一个句子：",
+      "answer": ""
     },
     {
       "id": 12,
       "type": "multiple-choice",
-      "question": "What does '名字' mean?",
-      "options": ["Age", "Name", "Address", "School"],
-      "correct": 1
+      "question": "选择最合适的词：这件事情很____，需要慎重考虑。",
+      "options": ["重要", "关键", "严重", "复杂"],
+      "correct": 0
     },
     {
       "id": 13,
       "type": "multiple-choice",
-      "question": "Which means 'younger sister'?",
-      "options": ["姐姐", "妹妹", "哥哥", "弟弟"],
-      "correct": 1
+      "question": ""忽视"的反义词是：",
+      "options": ["重视", "轻视", "歧视", "漠视"],
+      "correct": 0
     },
     {
       "id": 14,
       "type": "multiple-choice",
-      "question": "What does '家' mean?",
-      "options": ["School", "Home/Family", "Work", "Street"],
-      "correct": 1
+      "question": "下面哪个词组搭配不当？",
+      "options": ["提高能力", "发展兴趣", "完成学业", "影响成绩"],
+      "correct": 3
     },
     {
       "id": 15,
       "type": "writing",
-      "question": "Write the pinyin for '我' (without tone marks):",
-      "answer": "wo"
+      "question": "用"在...的前提下"造一个完整句子：",
+      "answer": ""
     }
   ]
 }

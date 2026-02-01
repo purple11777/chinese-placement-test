@@ -1,151 +1,112 @@
 {
   "day": 10,
-  "title": "Day 10 - Comprehensive Assessment",
+  "title": "Day 10 - 综合测试 (Comprehensive Test)",
   "questions": [
     {
       "id": 1,
-      "type": "multiple-choice",
-      "question": "What does '你好' mean?",
-      "options": ["Goodbye", "Hello", "Thank you", "Please"],
+      "type": "reading",
+      "passage": "阅读在学习中占据重要地位。通过阅读，我们不仅能够获取知识、开阔视野，还能提高语言能力和思维能力。然而，在数字时代，许多人习惯了浅层阅读，比如只看标题、浏览摘要，而缺乏深度思考。这种阅读方式虽然快速，但难以真正理解内容的深层含义。因此，我们应该培养深度阅读的习惯，选择高质量的读物，静下心来仔细品读，这样才能真正从阅读中受益。",
+      "question": "浅层阅读的主要问题是：",
+      "options": ["速度太慢", "难以理解深层含义", "太浪费时间", "需要专注"],
       "correct": 1
     },
     {
       "id": 2,
       "type": "multiple-choice",
-      "question": "How many people are in '我家有五口人'?",
-      "options": ["3", "4", "5", "6"],
+      "question": "选择正确的关联词：______ 在数字时代，______ 不能放弃深度阅读。",
+      "options": ["因为...所以...", "不但...而且...", "即使...也...", "只要...就..."],
       "correct": 2
     },
     {
       "id": 3,
       "type": "reading",
-      "passage": "小明每天早上七点起床。他八点去学校。下午他打篮球。晚上他做作业。",
-      "question": "What time does 小明 wake up?",
-      "options": ["6:00", "7:00", "8:00", "9:00"],
+      "passage": "创新思维是21世纪最重要的能力之一。创新不等于完全抛弃传统，而是在继承的基础上发展和突破。真正的创新需要扎实的基础知识、开放的思维方式，以及勇于尝试的精神。在学习过程中，我们应该敢于质疑、善于思考、勤于实践，只有这样才能培养出创新能力。",
+      "question": "根据文章，创新是指：",
+      "options": ["完全抛弃传统", "在继承基础上发展突破", "照搬别人的想法", "随意改变"],
       "correct": 1
     },
     {
       "id": 4,
       "type": "multiple-choice",
-      "question": "What does '图书馆' mean?",
-      "options": ["School", "Library", "Restaurant", "Hospital"],
+      "question": "选择正确的关联词：创新______ 需要知识基础，______ 需要开放思维。",
+      "options": ["虽然...但是...", "不仅...而且...", "如果...就...", "因为...所以..."],
       "correct": 1
     },
     {
       "id": 5,
       "type": "multiple-choice",
-      "question": "Which is the correct sentence?",
-      "options": ["我喜欢很中文", "我很喜欢中文", "很我喜欢中文", "喜欢我很中文"],
+      "question": ""扎实"的意思是：",
+      "options": ["不牢固", "牢固可靠", "简单", "复杂"],
       "correct": 1
     },
     {
       "id": 6,
       "type": "reading",
-      "passage": "因为明天是周末，所以我和朋友去看电影。",
-      "question": "Why are they going to see a movie?",
-      "options": ["Birthday", "It's the weekend", "School holiday", "Good weather"],
+      "passage": "时间管理能力对学习和生活都很重要。有效的时间管理不是让自己更忙碌，而是让生活更有质量。首先，要分清事情的轻重缓急，优先处理重要且紧急的事；其次，要学会说"不"，不要让琐碎的事情占用太多时间；最后，要给自己留出休息和思考的空间。合理安排时间，既能提高效率，又能保持身心健康。",
+      "question": "有效时间管理的目的是：",
+      "options": ["让自己更忙", "让生活更有质量", "做更多事情", "减少睡眠"],
       "correct": 1
     },
     {
       "id": 7,
       "type": "multiple-choice",
-      "question": "What is the measure word in '三本书'?",
-      "options": ["三", "本", "书", "None"],
-      "correct": 1
+      "question": ""轻重缓急"指的是：",
+      "options": ["事情的重要程度和紧急程度", "事情的大小", "事情的难度", "事情的数量"],
+      "correct": 0
     },
     {
       "id": 8,
       "type": "multiple-choice",
-      "question": "What does '虽然...但是...' express?",
-      "options": ["Cause and effect", "Contrast/concession", "Time sequence", "Condition"],
-      "correct": 1
+      "question": "选择正确的关联词：______ 安排好时间，______ 能提高效率。",
+      "options": ["虽然...但是...", "不仅...而且...", "只有...才...", "即使...也..."],
+      "correct": 2
     },
     {
       "id": 9,
-      "type": "reading",
-      "passage": "我的朋友王明是美国人。他会说中文。他在中国学习了两年。",
-      "question": "How long did 王明 study in China?",
-      "options": ["1 year", "2 years", "3 years", "4 years"],
+      "type": "multiple-choice",
+      "question": ""琐碎"的意思是：",
+      "options": ["重要的", "细小而繁杂的", "简单的", "困难的"],
       "correct": 1
     },
     {
       "id": 10,
       "type": "multiple-choice",
-      "question": "What does '会' mean in '他会说中文'?",
-      "options": ["Want to", "Can/able to", "Must", "Should"],
-      "correct": 1
+      "question": "下面哪个句子有语法错误？",
+      "options": ["只有努力学习，才能取得好成绩。", "只要努力学习，就能取得好成绩。", "只有努力学习，就能取得好成绩。", "如果努力学习，就能取得好成绩。"],
+      "correct": 2
     },
     {
       "id": 11,
       "type": "multiple-choice",
-      "question": "Which sentence asks 'What time is it?'",
-      "options": ["几个？", "多少钱？", "几点？", "什么？"],
-      "correct": 2
+      "question": ""品读"的意思是：",
+      "options": ["快速浏览", "仔细阅读体会", "随便翻翻", "大声朗读"],
+      "correct": 1
     },
     {
       "id": 12,
-      "type": "reading",
-      "passage": "我昨天去了书店，买了一本中文书。这本书很有意思。",
-      "question": "Where did the person go yesterday?",
-      "options": ["Library", "Bookstore", "School", "Restaurant"],
-      "correct": 1
+      "type": "writing",
+      "question": "用"既...又..."造一个完整的句子：",
+      "answer": ""
     },
     {
       "id": 13,
       "type": "multiple-choice",
-      "question": "What does '有意思' mean?",
-      "options": ["Boring", "Interesting", "Difficult", "Easy"],
+      "question": ""突破"的近义词是：",
+      "options": ["限制", "超越", "守护", "保持"],
       "correct": 1
     },
     {
       "id": 14,
       "type": "multiple-choice",
-      "question": "Complete: 我___他都是学生 (We both are students)",
-      "options": ["或", "和", "但", "因为"],
-      "correct": 1
-    },
-    {
-      "id": 15,
-      "type": "reading",
-      "passage": "我家有四口人：爸爸、妈妈、姐姐和我。爸爸是医生，妈妈是老师。姐姐在大学学习，我在高中学习。我们是一个快乐的家庭。",
-      "question": "What does the speaker's father do?",
-      "options": ["Teacher", "Doctor", "Student", "Driver"],
-      "correct": 1
-    },
-    {
-      "id": 16,
-      "type": "reading",
-      "passage": "我家有四口人：爸爸、妈妈、姐姐和我。爸爸是医生，妈妈是老师。姐姐在大学学习，我在高中学习。我们是一个快乐的家庭。",
-      "question": "Where does the older sister study?",
-      "options": ["Elementary school", "Middle school", "High school", "University"],
+      "question": "下面哪个搭配不正确？",
+      "options": ["开阔视野", "培养能力", "提高效率", "增加忙碌"],
       "correct": 3
     },
     {
-      "id": 17,
-      "type": "multiple-choice",
-      "question": "What does '快乐' mean?",
-      "options": ["Sad", "Happy", "Angry", "Tired"],
-      "correct": 1
-    },
-    {
-      "id": 18,
-      "type": "multiple-choice",
-      "question": "What does '大学' mean?",
-      "options": ["High school", "University", "Elementary school", "Middle school"],
-      "correct": 1
-    },
-    {
-      "id": 19,
+      "id": 15,
       "type": "writing",
-      "question": "Write 'I am a student' in Chinese characters:",
-      "answer": "我是学生"
-    },
-    {
-      "id": 20,
-      "type": "multiple-choice",
-      "question": "What is the best translation of '加油'?",
-      "options": ["Add oil", "Come on/Good luck", "Be careful", "See you"],
-      "correct": 1
+      "question": "改正下面句子中的错误：虽然他很努力，也取得了好成绩。",
+      "answer": ""
     }
   ]
 }

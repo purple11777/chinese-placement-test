@@ -1,113 +1,112 @@
 {
   "day": 3,
-  "title": "Day 3 - Common Verbs & Actions",
+  "title": "Day 3 - 科技与生活 (Technology and Life)",
   "questions": [
     {
       "id": 1,
-      "type": "multiple-choice",
-      "question": "What does '是' mean?",
-      "options": ["Have", "Is/am/are", "Go", "Come"],
-      "correct": 1
+      "type": "reading",
+      "passage": "人工智能技术正在深刻改变我们的生活方式。从智能手机的语音助手到自动驾驶汽车，从医疗诊断到教育辅助，人工智能的应用范围越来越广。然而，技术进步也带来了新的挑战。一方面，人工智能可以提高工作效率，解放人类的双手；另一方面，也有人担心它会取代人类的工作，导致失业问题。此外，数据隐私和算法偏见等问题也引起了广泛关注。因此，我们既要拥抱科技进步，又要谨慎应对其带来的挑战。",
+      "question": "根据文章，人工智能带来的主要挑战不包括：",
+      "options": ["可能导致失业", "数据隐私问题", "算法偏见", "设备价格太贵"],
+      "correct": 3
     },
     {
       "id": 2,
-      "type": "multiple-choice",
-      "question": "How do you say 'to have' in Chinese?",
-      "options": ["是", "有", "去", "来"],
-      "correct": 1
+      "type": "reading",
+      "passage": "人工智能技术正在深刻改变我们的生活方式。从智能手机的语音助手到自动驾驶汽车，从医疗诊断到教育辅助，人工智能的应用范围越来越广。然而，技术进步也带来了新的挑战。一方面，人工智能可以提高工作效率，解放人类的双手；另一方面，也有人担心它会取代人类的工作，导致失业问题。此外，数据隐私和算法偏见等问题也引起了广泛关注。因此，我们既要拥抱科技进步，又要谨慎应对其带来的挑战。",
+      "question": "作者对人工智能的态度是：",
+      "options": ["完全反对", "盲目乐观", "既肯定又谨慎", "无所谓"],
+      "correct": 2
     },
     {
       "id": 3,
       "type": "multiple-choice",
-      "question": "What does '去' mean?",
-      "options": ["Come", "Go", "Return", "Stay"],
-      "correct": 1
+      "question": "选择正确的关联词：______ 智能手机给我们带来便利，______ 过度使用会影响健康。",
+      "options": ["因为...所以...", "不但...而且...", "虽然...但是...", "如果...就..."],
+      "correct": 2
     },
     {
       "id": 4,
       "type": "multiple-choice",
-      "question": "Which verb means 'to come'?",
-      "options": ["去", "来", "走", "跑"],
+      "question": "选择正确的关联词：科技______ 改变了我们的生活方式，______ 影响了我们的思维方式。",
+      "options": ["虽然...但是...", "不仅...而且...", "因为...所以...", "即使...也..."],
       "correct": 1
     },
     {
       "id": 5,
       "type": "multiple-choice",
-      "question": "What does '做' mean?",
-      "options": ["Say", "Do/make", "See", "Want"],
+      "question": ""深刻"在文中的意思是：",
+      "options": ["复杂难懂", "程度很深，影响很大", "非常困难", "时间很长"],
       "correct": 1
     },
     {
       "id": 6,
-      "type": "reading",
-      "passage": "我去学校。我有很多朋友。",
-      "question": "Where does the person go?",
-      "options": ["Home", "School", "Work", "Store"],
+      "type": "multiple-choice",
+      "question": ""拥抱"在"拥抱科技进步"中的意思是：",
+      "options": ["抱住", "欢迎接受", "拒绝", "观察"],
       "correct": 1
     },
     {
       "id": 7,
       "type": "multiple-choice",
-      "question": "How do you say 'to want' in Chinese?",
-      "options": ["要", "用", "买", "卖"],
-      "correct": 0
+      "question": "下面哪个句子有语法错误？",
+      "options": ["随着科技的发展，人们的生活越来越便利。", "科技发展，人们生活变得方便了。", "随着科技发展，使得生活更便利了。", "科技的发展使生活更加便利。"],
+      "correct": 2
     },
     {
       "id": 8,
       "type": "multiple-choice",
-      "question": "What does '吃' mean?",
-      "options": ["Drink", "Eat", "Sleep", "Study"],
-      "correct": 1
+      "question": ""引起...关注"的正确搭配是：",
+      "options": ["引起广泛关注", "引起关注广泛", "广泛引起关注", "关注引起广泛"],
+      "correct": 0
     },
     {
       "id": 9,
-      "type": "multiple-choice",
-      "question": "Which means 'to drink'?",
-      "options": ["吃", "喝", "看", "听"],
-      "correct": 1
+      "type": "reading",
+      "passage": "社交媒体已经成为现代人生活中重要的一部分。通过社交平台，我们可以随时与朋友分享生活，了解世界各地的新闻。但是，过度依赖社交媒体也会产生负面影响，比如降低面对面交流的能力，影响睡眠质量，甚至导致焦虑情绪。专家建议，使用社交媒体要适度，不要让虚拟世界取代真实生活。",
+      "question": "根据文章，社交媒体的负面影响不包括：",
+      "options": ["降低面对面交流能力", "影响睡眠质量", "导致焦虑情绪", "增加生活费用"],
+      "correct": 3
     },
     {
       "id": 10,
       "type": "multiple-choice",
-      "question": "What does '看' mean?",
-      "options": ["Listen", "Read/watch", "Write", "Speak"],
-      "correct": 1
+      "question": ""适度"的意思是：",
+      "options": ["完全不用", "大量使用", "保持适当的程度", "偶尔使用"],
+      "correct": 2
     },
     {
       "id": 11,
-      "type": "multiple-choice",
-      "question": "How do you say 'to speak' in Chinese?",
-      "options": ["听", "写", "说", "读"],
-      "correct": 2
+      "type": "writing",
+      "question": "用"一方面...另一方面..."造一个关于科技的句子：",
+      "answer": ""
     },
     {
       "id": 12,
       "type": "multiple-choice",
-      "question": "What does '学习' mean?",
-      "options": ["Play", "Work", "Study", "Rest"],
-      "correct": 2
+      "question": "选择最合适的词：网络技术的发展______ 改变了人们的购物方式。",
+      "options": ["彻底", "稍微", "可能", "偶尔"],
+      "correct": 0
     },
     {
       "id": 13,
-      "type": "reading",
-      "passage": "他是学生。他每天学习中文。",
-      "question": "What does he study?",
-      "options": ["English", "Math", "Chinese", "Science"],
-      "correct": 2
+      "type": "multiple-choice",
+      "question": ""取代"的近义词是：",
+      "options": ["代替", "帮助", "支持", "陪伴"],
+      "correct": 0
     },
     {
       "id": 14,
       "type": "multiple-choice",
-      "question": "Which means 'to write'?",
-      "options": ["说", "听", "写", "读"],
-      "correct": 2
+      "question": "下面哪个词语搭配不当？",
+      "options": ["提高效率", "解放双手", "导致问题", "拥抱困难"],
+      "correct": 3
     },
     {
       "id": 15,
-      "type": "multiple-choice",
-      "question": "What does '睡觉' mean?",
-      "options": ["Wake up", "Sleep", "Dream", "Rest"],
-      "correct": 1
+      "type": "writing",
+      "question": "改正下面句子中的错误：随着科技发展，使得我们的生活更方便了。",
+      "answer": ""
     }
   ]
 }

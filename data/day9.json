@@ -1,116 +1,112 @@
 {
   "day": 9,
-  "title": "Day 9 - Complex Structures",
+  "title": "Day 9 - 理想与未来 (Ideals and Future)",
   "questions": [
     {
       "id": 1,
-      "type": "multiple-choice",
-      "question": "What does '和' mean in a sentence?",
-      "options": ["Or", "And", "But", "Because"],
+      "type": "reading",
+      "passage": "每个人都应该有自己的理想和目标。理想不是空想，而是需要通过努力才能实现的愿望。在追求理想的过程中，我们会遇到各种困难和挑战，但正是这些经历让我们成长。有些人因为害怕失败而不敢追求理想，但实际上，失败并不可怕，可怕的是从未尝试。即使最终没有完全实现理想，追梦的过程本身也是有意义的。它教会我们坚持、勇气和责任感。因此，年轻人应该勇敢地追求自己的理想，不要因为困难而放弃。",
+      "question": "根据文章，理想是：",
+      "options": ["空想", "通过努力能实现的愿望", "不可能实现的梦", "别人的期待"],
       "correct": 1
     },
     {
       "id": 2,
-      "type": "multiple-choice",
-      "question": "Which word means 'but'?",
-      "options": ["和", "但是", "因为", "所以"],
+      "type": "reading",
+      "passage": "每个人都应该有自己的理想和目标。理想不是空想，而是需要通过努力才能实现的愿望。在追求理想的过程中，我们会遇到各种困难和挑战，但正是这些经历让我们成长。有些人因为害怕失败而不敢追求理想，但实际上，失败并不可怕，可怕的是从未尝试。即使最终没有完全实现理想，追梦的过程本身也是有意义的。它教会我们坚持、勇气和责任感。因此，年轻人应该勇敢地追求自己的理想，不要因为困难而放弃。",
+      "question": "作者认为真正可怕的是：",
+      "options": ["失败", "从未尝试", "遇到困难", "别人的嘲笑"],
       "correct": 1
     },
     {
       "id": 3,
-      "type": "reading",
-      "passage": "我喜欢苹果，但是我不喜欢香蕉。",
-      "question": "What does the person like?",
-      "options": ["Bananas", "Apples", "Both", "Neither"],
-      "correct": 1
+      "type": "multiple-choice",
+      "question": "选择正确的关联词：______ 遇到困难，______ 不能放弃理想。",
+      "options": ["即使...也...", "不但...而且...", "因为...所以...", "如果...就..."],
+      "correct": 0
     },
     {
       "id": 4,
       "type": "multiple-choice",
-      "question": "What does '因为' mean?",
-      "options": ["So", "Because", "Therefore", "However"],
+      "question": "选择正确的关联词：理想______ 是目标，______ 是前进的动力。",
+      "options": ["虽然...但是...", "不仅...而且...", "如果...就...", "只要...就..."],
       "correct": 1
     },
     {
       "id": 5,
       "type": "multiple-choice",
-      "question": "What does '所以' mean?",
-      "options": ["Because", "So/therefore", "But", "And"],
+      "question": ""空想"的意思是：",
+      "options": ["有计划的想法", "不切实际的幻想", "理性的思考", "具体的目标"],
       "correct": 1
     },
     {
       "id": 6,
-      "type": "reading",
-      "passage": "因为今天下雨，所以我不去公园。",
-      "question": "Why isn't the person going to the park?",
-      "options": ["Too busy", "It's raining", "Too tired", "Park is closed"],
+      "type": "multiple-choice",
+      "question": ""追梦"指的是：",
+      "options": ["放弃理想", "追求梦想", "做梦", "逃避现实"],
       "correct": 1
     },
     {
       "id": 7,
       "type": "multiple-choice",
-      "question": "What does '下雨' mean?",
-      "options": ["Sunny", "Raining", "Snowing", "Windy"],
-      "correct": 1
+      "question": "下面哪个句子有语法错误？",
+      "options": ["即使遇到困难，也不能放弃。", "即使遇到困难，但不能放弃。", "虽然遇到困难，但不能放弃。", "虽然遇到困难，也不能放弃。"],
+      "correct": 3
     },
     {
       "id": 8,
       "type": "multiple-choice",
-      "question": "What does '以前' mean?",
-      "options": ["Before", "After", "During", "Always"],
-      "correct": 0
+      "question": ""正是"的作用是：",
+      "options": ["否定", "强调", "转折", "假设"],
+      "correct": 1
     },
     {
       "id": 9,
-      "type": "multiple-choice",
-      "question": "What does '以后' mean?",
-      "options": ["Before", "After", "During", "Never"],
+      "type": "reading",
+      "passage": "面对未来，我们既要有远大的理想，也要脚踏实地。制定合理的短期和长期目标，一步一步地向前推进，这样才能最终实现梦想。同时，要保持开放的心态，因为世界在不断变化，我们也需要根据实际情况调整自己的计划。重要的是，无论未来如何，都要保持学习的态度和积极的心态。",
+      "question": "根据文章，面对未来应该：",
+      "options": ["只有理想不行动", "脚踏实地，一步步前进", "等待机会", "不做计划"],
       "correct": 1
     },
     {
       "id": 10,
-      "type": "reading",
-      "passage": "我吃饭以后去学校。",
-      "question": "When does the person go to school?",
-      "options": ["Before eating", "After eating", "While eating", "Without eating"],
+      "type": "multiple-choice",
+      "question": ""脚踏实地"的意思是：",
+      "options": ["好高骛远", "认真踏实地做事", "原地不动", "快速行动"],
       "correct": 1
     },
     {
       "id": 11,
-      "type": "multiple-choice",
-      "question": "What does '虽然...但是...' structure mean?",
-      "options": ["If...then", "Although...but", "Because...so", "Not only...but also"],
-      "correct": 1
+      "type": "writing",
+      "question": "用"不是...而是..."造一个关于理想的句子：",
+      "answer": ""
     },
     {
       "id": 12,
-      "type": "reading",
-      "passage": "虽然很累，但是我还要学习。",
-      "question": "What will the person do even though tired?",
-      "options": ["Sleep", "Study", "Play", "Rest"],
-      "correct": 1
+      "type": "multiple-choice",
+      "question": "选择最合适的词：实现理想需要______ 的努力。",
+      "options": ["短暂", "偶尔", "持续", "简单"],
+      "correct": 2
     },
     {
       "id": 13,
       "type": "multiple-choice",
-      "question": "What does '还' mean in '还要学习'?",
-      "options": ["Also", "Still/yet", "Never", "Always"],
+      "question": ""推进"的意思是：",
+      "options": ["后退", "向前发展", "停止", "放弃"],
       "correct": 1
     },
     {
       "id": 14,
       "type": "multiple-choice",
-      "question": "What does '如果' mean?",
-      "options": ["If", "Then", "Maybe", "Never"],
-      "correct": 0
+      "question": "下面哪个搭配不正确？",
+      "options": ["追求理想", "实现梦想", "放弃努力", "保持态度"],
+      "correct": 2
     },
     {
       "id": 15,
-      "type": "reading",
-      "passage": "我喜欢读书和看电影。",
-      "question": "What does the person like to do?",
-      "options": ["Read and watch movies", "Only read", "Only watch movies", "Neither"],
-      "correct": 0
+      "type": "writing",
+      "question": "用"即使...也..."造一个关于追求理想的完整句子：",
+      "answer": ""
     }
   ]
 }

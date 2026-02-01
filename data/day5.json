@@ -1,112 +1,112 @@
 {
   "day": 5,
-  "title": "Day 5 - Food & Daily Life",
+  "title": "Day 5 - 传统文化 (Traditional Culture)",
   "questions": [
     {
       "id": 1,
-      "type": "multiple-choice",
-      "question": "What does '米饭' mean?",
-      "options": ["Noodles", "Rice", "Bread", "Soup"],
-      "correct": 1
+      "type": "reading",
+      "passage": "中国传统节日蕴含着深厚的文化内涵。以中秋节为例，它不仅是一个赏月吃月饼的节日，更重要的是体现了中国人对团圆的重视。在这一天，无论身在何处，人们都会想方设法与家人团聚。月圆象征着家庭的圆满，而月饼则代表着甜蜜和幸福。除了中秋节，春节、端午节、清明节等传统节日也都有各自独特的文化意义。这些节日不仅传承了几千年的文化传统，也反映了中华民族的价值观念。因此，保护和传承传统节日对于维护文化认同具有重要意义。",
+      "question": "根据文章，中秋节最重要的文化内涵是：",
+      "options": ["赏月", "吃月饼", "重视团圆", "庆祝丰收"],
+      "correct": 2
     },
     {
       "id": 2,
-      "type": "multiple-choice",
-      "question": "How do you say 'water' in Chinese?",
-      "options": ["茶", "水", "奶", "酒"],
-      "correct": 1
+      "type": "reading",
+      "passage": "中国传统节日蕴含着深厚的文化内涵。以中秋节为例，它不仅是一个赏月吃月饼的节日，更重要的是体现了中国人对团圆的重视。在这一天，无论身在何处，人们都会想方设法与家人团聚。月圆象征着家庭的圆满，而月饼则代表着甜蜜和幸福。除了中秋节，春节、端午节、清明节等传统节日也都有各自独特的文化意义。这些节日不仅传承了几千年的文化传统，也反映了中华民族的价值观念。因此，保护和传承传统节日对于维护文化认同具有重要意义。",
+      "question": "作者认为传统节日的重要性在于：",
+      "options": ["可以放假休息", "可以吃美食", "传承文化、维护文化认同", "可以旅游"],
+      "correct": 2
     },
     {
       "id": 3,
       "type": "multiple-choice",
-      "question": "What does '面条' mean?",
-      "options": ["Rice", "Noodles", "Bread", "Dumplings"],
+      "question": "选择正确的关联词：传统文化______ 是历史的沉淀，______ 是民族的根基。",
+      "options": ["虽然...但是...", "不仅...而且...", "如果...就...", "因为...所以..."],
       "correct": 1
     },
     {
       "id": 4,
       "type": "multiple-choice",
-      "question": "Which means 'tea'?",
-      "options": ["水", "茶", "奶", "咖啡"],
-      "correct": 1
+      "question": "选择正确的关联词：______ 现代化进程加快，______ 我们不能忘记传统文化。",
+      "options": ["因为...所以...", "不但...而且...", "即使...也...", "只要...就..."],
+      "correct": 2
     },
     {
       "id": 5,
       "type": "multiple-choice",
-      "question": "What does '苹果' mean?",
-      "options": ["Orange", "Banana", "Apple", "Grape"],
-      "correct": 2
+      "question": ""蕴含"的意思是：",
+      "options": ["包含在内", "完全没有", "表面显示", "快速消失"],
+      "correct": 0
     },
     {
       "id": 6,
       "type": "multiple-choice",
-      "question": "How do you say 'book' in Chinese?",
-      "options": ["本", "书", "笔", "纸"],
+      "question": ""想方设法"的意思是：",
+      "options": ["不愿意做", "用各种办法", "简单尝试", "放弃努力"],
       "correct": 1
     },
     {
       "id": 7,
-      "type": "reading",
-      "passage": "我早上吃面包和喝牛奶。中午我吃米饭。",
-      "question": "What does the person eat for lunch?",
-      "options": ["Bread", "Noodles", "Rice", "Dumplings"],
-      "correct": 2
+      "type": "multiple-choice",
+      "question": "下面哪个句子有语法错误？",
+      "options": ["传统文化不仅丰富，而且深刻。", "传统文化既丰富又深刻。", "传统文化不仅丰富，还很深刻。", "传统文化不仅丰富，但是深刻。"],
+      "correct": 3
     },
     {
       "id": 8,
       "type": "multiple-choice",
-      "question": "What does '笔' mean?",
-      "options": ["Book", "Pen", "Paper", "Desk"],
+      "question": ""象征"的意思是：",
+      "options": ["真实存在", "用具体事物代表抽象意义", "完全相同", "毫无关系"],
       "correct": 1
     },
     {
       "id": 9,
-      "type": "multiple-choice",
-      "question": "Which means 'computer'?",
-      "options": ["电视", "电话", "电脑", "电影"],
-      "correct": 2
+      "type": "reading",
+      "passage": "书法是中国独特的传统艺术形式之一。它不仅仅是写字，更是一种艺术创作和精神修养的过程。通过练习书法，人们可以陶冶情操、培养耐心、提高审美能力。古人说："字如其人"，意思是从一个人的字可以看出他的性格和修养。如今，虽然电脑打字越来越普及，但书法艺术依然受到许多人的喜爱和重视。",
+      "question": "根据文章，练习书法的好处不包括：",
+      "options": ["陶冶情操", "培养耐心", "提高审美", "提高打字速度"],
+      "correct": 3
     },
     {
       "id": 10,
       "type": "multiple-choice",
-      "question": "What does '鸡蛋' mean?",
-      "options": ["Chicken", "Egg", "Fish", "Meat"],
+      "question": ""陶冶情操"的意思是：",
+      "options": ["学习知识", "培养高尚的情趣和品德", "锻炼身体", "赚钱谋生"],
       "correct": 1
     },
     {
       "id": 11,
-      "type": "multiple-choice",
-      "question": "How do you say 'milk'?",
-      "options": ["水", "茶", "牛奶", "咖啡"],
-      "correct": 2
+      "type": "writing",
+      "question": "用"不仅...更..."造一个关于传统文化的句子：",
+      "answer": ""
     },
     {
       "id": 12,
       "type": "multiple-choice",
-      "question": "What does '学校' mean?",
-      "options": ["Home", "School", "Store", "Park"],
-      "correct": 1
+      "question": "选择最合适的词：传统文化需要我们用心去______ 和传承。",
+      "options": ["保护", "破坏", "忽视", "抛弃"],
+      "correct": 0
     },
     {
       "id": 13,
       "type": "multiple-choice",
-      "question": "Which means 'phone'?",
-      "options": ["电脑", "电话", "电视", "电影"],
-      "correct": 1
+      "question": ""传承"的近义词是：",
+      "options": ["继承", "放弃", "改变", "忘记"],
+      "correct": 0
     },
     {
       "id": 14,
       "type": "multiple-choice",
-      "question": "What does '房间' mean?",
-      "options": ["House", "Room", "Door", "Window"],
-      "correct": 1
+      "question": "下面哪个词语搭配不当？",
+      "options": ["保护传统", "传承文化", "维护认同", "提高修养"],
+      "correct": 3
     },
     {
       "id": 15,
-      "type": "multiple-choice",
-      "question": "How do you say 'breakfast'?",
-      "options": ["早饭", "午饭", "晚饭", "夜饭"],
-      "correct": 0
+      "type": "writing",
+      "question": "改正下面句子中的错误：传统文化不仅重要，但是需要保护。",
+      "answer": ""
     }
   ]
 }

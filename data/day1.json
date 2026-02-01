@@ -1,110 +1,113 @@
 {
   "day": 1,
-  "title": "Day 1 - Basic Greetings & Characters",
+  "title": "Day 1 - 阅读理解与语法 (Reading Comprehension & Grammar)",
   "questions": [
     {
       "id": 1,
-      "type": "multiple-choice",
-      "question": "What does '你好' mean?",
-      "options": ["Goodbye", "Hello", "Thank you", "Sorry"],
-      "correct": 1
+      "type": "reading",
+      "passage": "在现代社会，网络已经成为人们生活中不可缺少的一部分。通过网络，我们可以学习知识、了解新闻、与朋友交流。然而，过度使用网络也会带来一些问题，比如影响视力、减少面对面交流的机会，甚至导致网络成瘾。因此，我们应该合理使用网络，既要利用它的优势，又要避免它的负面影响。",
+      "question": "根据文章，网络使用的主要问题是什么？",
+      "options": ["网速太慢", "费用太高", "可能导致健康和社交问题", "内容不够丰富"],
+      "correct": 2
     },
     {
       "id": 2,
-      "type": "multiple-choice",
-      "question": "Which character means 'person'?",
-      "options": ["人", "入", "八", "个"],
-      "correct": 0
+      "type": "reading",
+      "passage": "在现代社会，网络已经成为人们生活中不可缺少的一部分。通过网络，我们可以学习知识、了解新闻、与朋友交流。然而，过度使用网络也会带来一些问题，比如影响视力、减少面对面交流的机会，甚至导致网络成瘾。因此，我们应该合理使用网络，既要利用它的优势，又要避免它的负面影响。",
+      "question": "作者对使用网络的态度是：",
+      "options": ["完全反对", "完全支持", "要合理使用", "无所谓"],
+      "correct": 2
     },
     {
       "id": 3,
       "type": "multiple-choice",
-      "question": "How do you say 'goodbye' in Chinese?",
-      "options": ["你好", "再见", "谢谢", "对不起"],
+      "question": "选择正确的关联词：______ 他学习很努力，______ 成绩一直很好。",
+      "options": ["虽然...但是...", "因为...所以...", "不仅...而且...", "如果...就..."],
       "correct": 1
     },
     {
       "id": 4,
       "type": "multiple-choice",
-      "question": "What does '谢谢' mean?",
-      "options": ["Hello", "Goodbye", "Thank you", "Please"],
-      "correct": 2
+      "question": "选择正确的关联词：______ 天气很冷，______ 我还是坚持晨跑。",
+      "options": ["因为...所以...", "虽然...但是...", "不但...而且...", "只要...就..."],
+      "correct": 1
     },
     {
       "id": 5,
       "type": "multiple-choice",
-      "question": "Which number is '五'?",
-      "options": ["3", "4", "5", "6"],
-      "correct": 2
+      "question": ""关键"最接近的意思是：",
+      "options": ["困难", "重要", "特别", "复杂"],
+      "correct": 1
     },
     {
       "id": 6,
       "type": "multiple-choice",
-      "question": "What is the character for 'big'?",
-      "options": ["小", "大", "中", "多"],
+      "question": ""得不偿失"的意思是：",
+      "options": ["得到的比失去的多", "得到的不值得付出", "什么都没得到", "失去了所有"],
       "correct": 1
     },
     {
       "id": 7,
       "type": "multiple-choice",
-      "question": "How do you write '10' in Chinese?",
-      "options": ["九", "十", "八", "七"],
+      "question": "下面哪个句子有语法错误？",
+      "options": ["他参加了很多活动，结果影响了学习成绩。", "他参加很多活动，结果影响了他学习成绩。", "他参加了很多活动，结果成绩受到了影响。", "因为参加太多活动，所以他的成绩下降了。"],
       "correct": 1
     },
     {
       "id": 8,
       "type": "multiple-choice",
-      "question": "What does '小' mean?",
-      "options": ["Big", "Small", "Medium", "Many"],
-      "correct": 1
+      "question": "选择正确的量词：我买了三____书。",
+      "options": ["本", "个", "张", "条"],
+      "correct": 0
     },
     {
       "id": 9,
-      "type": "multiple-choice",
-      "question": "Which is the correct pinyin for '中国'?",
-      "options": ["Zhōnggúo", "Zhōngguó", "Zhònggúo", "Zōngguó"],
+      "type": "reading",
+      "passage": "传统节日是一个国家文化的重要组成部分。在中国，春节是最重要的传统节日。每年春节，无论人们在哪里工作，都会尽量回家与家人团聚。这不仅体现了中国人重视家庭的传统，也反映了人们对新一年的美好期待。",
+      "question": "春节最能体现中国人的什么价值观？",
+      "options": ["重视工作", "重视家庭", "重视朋友", "重视学习"],
       "correct": 1
     },
     {
       "id": 10,
       "type": "multiple-choice",
-      "question": "What does '不客气' mean?",
-      "options": ["Thank you", "You're welcome", "Excuse me", "I'm sorry"],
-      "correct": 1
+      "question": ""无论...都..."表示的是：",
+      "options": ["条件关系", "因果关系", "转折关系", "让步关系"],
+      "correct": 3
     },
     {
       "id": 11,
       "type": "writing",
-      "question": "Write the pinyin for '你好' (without tone marks):",
-      "answer": "nihao"
+      "question": "用"不但...而且..."造一个完整的句子（关于学习或课外活动）：",
+      "answer": ""
     },
     {
       "id": 12,
       "type": "multiple-choice",
-      "question": "Which number is '一'?",
-      "options": ["1", "2", "3", "4"],
+      "question": "选择最合适的词：这个问题很复杂，需要我们____研究。",
+      "options": ["仔细", "小心", "认真", "严格"],
       "correct": 0
     },
     {
       "id": 13,
-      "type": "multiple-choice",
-      "question": "What does '中' mean?",
-      "options": ["Left", "Right", "Middle", "Outside"],
+      "type": "reading",
+      "passage": "环境保护已经成为全球关注的重要问题。随着工业化的发展，空气污染、水污染等问题日益严重。如果我们不采取有效措施，将来可能面临更严重的环境危机。因此，保护环境不仅是政府的责任，也是每个人的责任。",
+      "question": "作者认为谁应该负责保护环境？",
+      "options": ["只有政府", "只有个人", "政府和个人都有责任", "环保组织"],
       "correct": 2
     },
     {
       "id": 14,
       "type": "multiple-choice",
-      "question": "How do you say 'please' in Chinese?",
-      "options": ["谢谢", "请", "对", "好"],
-      "correct": 1
+      "question": ""日益"的意思是：",
+      "options": ["每天", "逐渐", "一天比一天（程度加深）", "偶尔"],
+      "correct": 2
     },
     {
       "id": 15,
-      "type": "multiple-choice",
-      "question": "What is '三' in numbers?",
-      "options": ["1", "2", "3", "4"],
-      "correct": 2
+      "type": "writing",
+      "question": "改正下面句子中的错误：我觉得这个问题值得我们去讨论它。",
+      "answer": ""
     }
   ]
 }

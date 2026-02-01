@@ -1,111 +1,112 @@
 {
   "day": 4,
-  "title": "Day 4 - Numbers & Time",
+  "title": "Day 4 - 教育与学习方法 (Education and Learning Methods)",
   "questions": [
     {
       "id": 1,
-      "type": "multiple-choice",
-      "question": "What is '二十' in numbers?",
-      "options": ["12", "20", "22", "30"],
+      "type": "reading",
+      "passage": "学习方法对学习效果有着重要的影响。有些学生习惯死记硬背，虽然短期内可以记住很多内容，但很快就会忘记；而那些注重理解和应用的学生，不但能够更好地掌握知识，而且能够灵活运用。研究表明，主动学习比被动学习更有效。比如，通过讨论、提问、实践等方式学习，远比单纯地听课或看书效果好。此外，良好的学习习惯也很关键，包括制定学习计划、定期复习、保持专注等。只有找到适合自己的学习方法，才能真正提高学习效率。",
+      "question": "根据文章，死记硬背的主要缺点是：",
+      "options": ["太费时间", "容易忘记", "太难做到", "需要很多工具"],
       "correct": 1
     },
     {
       "id": 2,
-      "type": "multiple-choice",
-      "question": "How do you say '15' in Chinese?",
-      "options": ["十五", "五十", "十四", "四十"],
-      "correct": 0
+      "type": "reading",
+      "passage": "学习方法对学习效果有着重要的影响。有些学生习惯死记硬背，虽然短期内可以记住很多内容，但很快就会忘记；而那些注重理解和应用的学生，不但能够更好地掌握知识，而且能够灵活运用。研究表明，主动学习比被动学习更有效。比如，通过讨论、提问、实践等方式学习，远比单纯地听课或看书效果好。此外，良好的学习习惯也很关键，包括制定学习计划、定期复习、保持专注等。只有找到适合自己的学习方法，才能真正提高学习效率。",
+      "question": "文章提到的主动学习方式不包括：",
+      "options": ["讨论", "提问", "实践", "抄写"],
+      "correct": 3
     },
     {
       "id": 3,
       "type": "multiple-choice",
-      "question": "What does '几点' mean?",
-      "options": ["How many", "What time", "Which day", "How much"],
-      "correct": 1
+      "question": "选择正确的关联词：______ 努力学习，______ 能取得好成绩。",
+      "options": ["虽然...但是...", "不但...而且...", "只有...才...", "即使...也..."],
+      "correct": 2
     },
     {
       "id": 4,
       "type": "multiple-choice",
-      "question": "How do you say 'Monday' in Chinese?",
-      "options": ["星期一", "星期二", "星期天", "星期五"],
-      "correct": 0
+      "question": "选择正确的关联词：______ 掌握学习方法很重要，______ 坚持不懈更关键。",
+      "options": ["因为...所以...", "虽然...但是...", "不仅...而且...", "只要...就..."],
+      "correct": 1
     },
     {
       "id": 5,
       "type": "multiple-choice",
-      "question": "What is '五十' in numbers?",
-      "options": ["15", "50", "55", "5"],
+      "question": ""死记硬背"的意思是：",
+      "options": ["理解性记忆", "不理解只是机械记忆", "反复练习", "认真学习"],
       "correct": 1
     },
     {
       "id": 6,
       "type": "multiple-choice",
-      "question": "Which means 'Sunday'?",
-      "options": ["星期一", "星期六", "星期天", "星期五"],
-      "correct": 2
+      "question": ""灵活"的意思是：",
+      "options": ["固定不变", "能够适应不同情况", "非常快速", "特别认真"],
+      "correct": 1
     },
     {
       "id": 7,
       "type": "multiple-choice",
-      "question": "What does '今天' mean?",
-      "options": ["Yesterday", "Today", "Tomorrow", "Now"],
-      "correct": 1
+      "question": "下面哪个句子有语法错误？",
+      "options": ["只有努力学习，才能考上好大学。", "只要努力学习，就能提高成绩。", "只有努力学习，就能成功。", "如果努力学习，就会有进步。"],
+      "correct": 2
     },
     {
       "id": 8,
       "type": "multiple-choice",
-      "question": "How do you write '100' in Chinese?",
-      "options": ["十", "百", "千", "万"],
+      "question": ""远比"表示的是：",
+      "options": ["距离很远", "程度差别很大", "时间很长", "完全相同"],
       "correct": 1
     },
     {
       "id": 9,
-      "type": "multiple-choice",
-      "question": "What does '明天' mean?",
-      "options": ["Yesterday", "Today", "Tomorrow", "This week"],
-      "correct": 2
+      "type": "reading",
+      "passage": "批判性思维是现代教育强调的重要能力之一。它不仅要求学生能够理解和记忆知识，更重要的是要学会质疑、分析和评价。具有批判性思维的学生不会盲目接受所有信息，而是会思考信息的来源、逻辑和可靠性。培养这种能力需要鼓励学生多提问题，从不同角度思考问题，并且敢于表达自己的观点。",
+      "question": "批判性思维最重要的特点是：",
+      "options": ["记忆力强", "会质疑和分析", "学习速度快", "成绩优秀"],
+      "correct": 1
     },
     {
       "id": 10,
-      "type": "reading",
-      "passage": "今天是星期三。明天是星期四。",
-      "question": "What day is tomorrow?",
-      "options": ["Monday", "Wednesday", "Thursday", "Friday"],
-      "correct": 2
+      "type": "multiple-choice",
+      "question": ""盲目"的意思是：",
+      "options": ["仔细思考", "没有经过思考就接受", "认真观察", "慢慢考虑"],
+      "correct": 1
     },
     {
       "id": 11,
-      "type": "multiple-choice",
-      "question": "How do you say 'Friday'?",
-      "options": ["星期四", "星期五", "星期六", "星期天"],
-      "correct": 1
+      "type": "writing",
+      "question": "用"不但...而且..."造一个关于学习的句子：",
+      "answer": ""
     },
     {
       "id": 12,
       "type": "multiple-choice",
-      "question": "What is '三十' in numbers?",
-      "options": ["13", "30", "33", "23"],
-      "correct": 1
+      "question": "选择最合适的词：学习需要______ 的态度，不能马虎。",
+      "options": ["认真", "快速", "简单", "复杂"],
+      "correct": 0
     },
     {
       "id": 13,
       "type": "multiple-choice",
-      "question": "What does '现在' mean?",
-      "options": ["Later", "Before", "Now", "Soon"],
-      "correct": 2
+      "question": ""坚持不懈"的意思是：",
+      "options": ["很快放弃", "持续努力不放弃", "偶尔尝试", "从不开始"],
+      "correct": 1
     },
     {
       "id": 14,
       "type": "multiple-choice",
-      "question": "How do you say 'Saturday'?",
-      "options": ["星期五", "星期六", "星期天", "星期一"],
-      "correct": 1
+      "question": "下面哪个搭配不正确？",
+      "options": ["提高效率", "掌握知识", "制定计划", "保持忘记"],
+      "correct": 3
     },
     {
       "id": 15,
       "type": "writing",
-      "question": "Write '25' in Chinese characters:",
-      "answer": "二十五"
+      "question": "用"只有...才..."造一个关于学习的完整句子：",
+      "answer": ""
     }
   ]
 }

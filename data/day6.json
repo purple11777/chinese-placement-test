@@ -1,114 +1,112 @@
 {
   "day": 6,
-  "title": "Day 6 - Grammar Fundamentals",
+  "title": "Day 6 - 健康与运动 (Health and Sports)",
   "questions": [
     {
       "id": 1,
-      "type": "multiple-choice",
-      "question": "What does '什么' mean?",
-      "options": ["Who", "What", "Where", "When"],
-      "correct": 1
+      "type": "reading",
+      "passage": "运动对身心健康都有重要作用。从生理角度来看，规律运动可以增强体质、提高免疫力、预防疾病；从心理角度看，运动能够缓解压力、改善情绪、提升自信。然而，现代青少年普遍缺乏运动，主要原因包括学业压力大、电子设备使用过多等。这种久坐不动的生活方式会导致肥胖、近视、心理问题等健康隐患。因此，专家建议，无论多忙，每天至少应该保证30分钟的中等强度运动。只有养成良好的运动习惯，才能拥有健康的体魄和积极的心态。",
+      "question": "根据文章，运动的好处不包括：",
+      "options": ["增强体质", "提高免疫力", "缓解压力", "提高学习成绩"],
+      "correct": 3
     },
     {
       "id": 2,
-      "type": "multiple-choice",
-      "question": "How do you say 'where' in Chinese?",
-      "options": ["什么", "谁", "哪里", "怎么"],
-      "correct": 2
+      "type": "reading",
+      "passage": "运动对身心健康都有重要作用。从生理角度来看，规律运动可以增强体质、提高免疫力、预防疾病；从心理角度看，运动能够缓解压力、改善情绪、提升自信。然而，现代青少年普遍缺乏运动，主要原因包括学业压力大、电子设备使用过多等。这种久坐不动的生活方式会导致肥胖、近视、心理问题等健康隐患。因此，专家建议，无论多忙，每天至少应该保证30分钟的中等强度运动。只有养成良好的运动习惯，才能拥有健康的体魄和积极的心态。",
+      "question": "青少年缺乏运动的主要原因是：",
+      "options": ["运动场地不足", "学业压力大、使用电子设备过多", "不喜欢运动", "天气不好"],
+      "correct": 1
     },
     {
       "id": 3,
       "type": "multiple-choice",
-      "question": "What does '谁' mean?",
-      "options": ["What", "Who", "When", "Why"],
-      "correct": 1
+      "question": "选择正确的关联词：______ 坚持运动，______ 能保持健康。",
+      "options": ["虽然...但是...", "不仅...而且...", "只有...才...", "因为...所以..."],
+      "correct": 2
     },
     {
       "id": 4,
       "type": "multiple-choice",
-      "question": "Which word means 'how'?",
-      "options": ["什么", "哪里", "怎么", "为什么"],
-      "correct": 2
+      "question": "选择正确的关联词：运动______ 对身体有益，______ 对心理健康也有帮助。",
+      "options": ["虽然...但是...", "不仅...而且...", "如果...就...", "即使...也..."],
+      "correct": 1
     },
     {
       "id": 5,
       "type": "multiple-choice",
-      "question": "What does '不' mean in a sentence?",
-      "options": ["Yes", "No/not", "Maybe", "Also"],
+      "question": ""缓解"的意思是：",
+      "options": ["加重", "使变得轻松一些", "完全消除", "保持不变"],
       "correct": 1
     },
     {
       "id": 6,
-      "type": "reading",
-      "passage": "他不是老师。他是学生。",
-      "question": "What is he?",
-      "options": ["Teacher", "Student", "Doctor", "Driver"],
+      "type": "multiple-choice",
+      "question": ""体魄"的意思是：",
+      "options": ["智力", "身体", "精神", "性格"],
       "correct": 1
     },
     {
       "id": 7,
       "type": "multiple-choice",
-      "question": "What does '没有' mean?",
-      "options": ["Have", "Don't have", "Want", "Don't want"],
-      "correct": 1
+      "question": "下面哪个句子有语法错误？",
+      "options": ["只有坚持运动，才能保持健康。", "只要坚持运动，就能保持健康。", "只有坚持运动，就能保持健康。", "如果坚持运动，就能保持健康。"],
+      "correct": 2
     },
     {
       "id": 8,
       "type": "multiple-choice",
-      "question": "In the sentence '我吃饭', what is the word order?",
-      "options": ["Object-Verb-Subject", "Subject-Verb-Object", "Verb-Subject-Object", "Subject-Object-Verb"],
-      "correct": 1
+      "question": ""久坐不动"会导致：",
+      "options": ["健康问题", "学习进步", "心情愉快", "能力提高"],
+      "correct": 0
     },
     {
       "id": 9,
-      "type": "multiple-choice",
-      "question": "What does '吗' at the end of a sentence indicate?",
-      "options": ["Statement", "Question", "Command", "Exclamation"],
-      "correct": 1
+      "type": "reading",
+      "passage": "合理的饮食习惯对健康至关重要。营养学家建议，日常饮食应该均衡搭配，多吃蔬菜水果，适量摄入蛋白质，少吃油腻和高糖食物。此外，规律的用餐时间也很重要，不要经常跳过早餐或暴饮暴食。良好的饮食习惯配合适当运动，是保持健康的基础。",
+      "question": "根据文章，健康饮食的要点不包括：",
+      "options": ["均衡搭配", "多吃蔬菜水果", "规律用餐", "只吃肉类"],
+      "correct": 3
     },
     {
       "id": 10,
       "type": "multiple-choice",
-      "question": "How do you say 'why' in Chinese?",
-      "options": ["什么", "怎么", "为什么", "哪里"],
-      "correct": 2
+      "question": ""至关重要"的意思是：",
+      "options": ["不太重要", "非常重要", "可有可无", "完全不重要"],
+      "correct": 1
     },
     {
       "id": 11,
-      "type": "reading",
-      "passage": "你是学生吗？",
-      "question": "What type of sentence is this?",
-      "options": ["Statement", "Question", "Command", "Exclamation"],
-      "correct": 1
+      "type": "writing",
+      "question": "用"从...角度来看"造一个关于健康的句子：",
+      "answer": ""
     },
     {
       "id": 12,
       "type": "multiple-choice",
-      "question": "What does '也' mean?",
-      "options": ["Not", "Very", "Also/too", "Only"],
-      "correct": 2
+      "question": "选择最合适的词：运动能够______ 增强体质。",
+      "options": ["有效", "困难", "缓慢", "偶尔"],
+      "correct": 0
     },
     {
       "id": 13,
       "type": "multiple-choice",
-      "question": "Which means 'when'?",
-      "options": ["什么时候", "什么地方", "什么人", "什么东西"],
-      "correct": 0
+      "question": ""养成习惯"的"养成"意思是：",
+      "options": ["破坏", "逐渐形成", "立即改变", "偶尔尝试"],
+      "correct": 1
     },
     {
       "id": 14,
       "type": "multiple-choice",
-      "question": "What does '都' mean?",
-      "options": ["Not", "All/both", "Some", "None"],
-      "correct": 1
+      "question": "下面哪个搭配不正确？",
+      "options": ["增强体质", "缓解压力", "预防疾病", "提高肥胖"],
+      "correct": 3
     },
     {
       "id": 15,
-      "type": "reading",
-      "passage": "我和他都是学生。",
-      "question": "What are both of them?",
-      "options": ["Teachers", "Students", "Doctors", "Workers"],
-      "correct": 1
+      "type": "writing",
+      "question": "用"无论...都..."造一个关于运动的完整句子：",
+      "answer": ""
     }
   ]
 }
