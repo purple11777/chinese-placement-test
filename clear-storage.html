@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clear LocalStorage - Chinese Test</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #667eea;
+        }
+        .button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 10px;
+        }
+        .button:hover {
+            background: #5568d3;
+        }
+        .danger {
+            background: #dc3545;
+        }
+        .danger:hover {
+            background: #c82333;
+        }
+        .success {
+            background: #28a745;
+        }
+        .message {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        .success-msg {
+            background: #d4edda;
+            color: #155724;
+        }
+        .info {
+            background: #d1ecf1;
+            color: #0c5460;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔧 Chinese Placement Test - Debug Tool</h1>
+
+    <div class="info">
+        <p><strong>Use this page to reset your test data if:</strong></p>
+        <ul style="text-align: left;">
+            <li>Grey circles not showing on initial load</li>
+            <li>Old progress is interfering with testing</li>
+            <li>You want to start completely fresh</li>
+        </ul>
+    </div>
+
+    <button class="button danger" onclick="clearStorage()">
+        Clear All Progress Data
+    </button>
+
+    <button class="button success" onclick="goToTest()">
+        Open Test Application
+    </button>
+
+    <div id="message"></div>
+
+    <script>
+        function clearStorage() {
+            try {
+                localStorage.removeItem('chineseTestProgress');
+                document.getElementById('message').innerHTML =
+                    '<div class="message success-msg">✅ Progress data cleared! All days will be grey on next load.</div>';
+                console.log('Cleared chineseTestProgress from localStorage');
+            } catch (e) {
+                document.getElementById('message').innerHTML =
+                    '<div class="message" style="background:#f8d7da;color:#721c24;">❌ Error: ' + e.message + '</div>';
+            }
+        }
+
+        function goToTest() {
+            window.location.href = 'index.html';
+        }
+
+        // Show current status
+        window.onload = function() {
+            const saved = localStorage.getItem('chineseTestProgress');
+            if (saved) {
+                const data = JSON.parse(saved);
+                const completed = Object.values(data).filter(s => s === 'complete').length;
+                document.getElementById('message').innerHTML =
+                    '<div class="message" style="background:#fff3cd;color:#856404;">ℹ️ Current progress: ' +
+                    completed + '/10 days completed</div>';
+            } else {
+                document.getElementById('message').innerHTML =
+                    '<div class="message" style="background:#d1ecf1;color:#0c5460;">ℹ️ No saved progress found</div>';
+            }
+        };
+    </script>
+</body>
+</html>
