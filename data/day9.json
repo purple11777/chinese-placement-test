@@ -1,0 +1,116 @@
+{
+  "day": 9,
+  "title": "Day 9 - Complex Structures",
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple-choice",
+      "question": "What does '和' mean in a sentence?",
+      "options": ["Or", "And", "But", "Because"],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple-choice",
+      "question": "Which word means 'but'?",
+      "options": ["和", "但是", "因为", "所以"],
+      "correct": 1
+    },
+    {
+      "id": 3,
+      "type": "reading",
+      "passage": "我喜欢苹果，但是我不喜欢香蕉。",
+      "question": "What does the person like?",
+      "options": ["Bananas", "Apples", "Both", "Neither"],
+      "correct": 1
+    },
+    {
+      "id": 4,
+      "type": "multiple-choice",
+      "question": "What does '因为' mean?",
+      "options": ["So", "Because", "Therefore", "However"],
+      "correct": 1
+    },
+    {
+      "id": 5,
+      "type": "multiple-choice",
+      "question": "What does '所以' mean?",
+      "options": ["Because", "So/therefore", "But", "And"],
+      "correct": 1
+    },
+    {
+      "id": 6,
+      "type": "reading",
+      "passage": "因为今天下雨，所以我不去公园。",
+      "question": "Why isn't the person going to the park?",
+      "options": ["Too busy", "It's raining", "Too tired", "Park is closed"],
+      "correct": 1
+    },
+    {
+      "id": 7,
+      "type": "multiple-choice",
+      "question": "What does '下雨' mean?",
+      "options": ["Sunny", "Raining", "Snowing", "Windy"],
+      "correct": 1
+    },
+    {
+      "id": 8,
+      "type": "multiple-choice",
+      "question": "What does '以前' mean?",
+      "options": ["Before", "After", "During", "Always"],
+      "correct": 0
+    },
+    {
+      "id": 9,
+      "type": "multiple-choice",
+      "question": "What does '以后' mean?",
+      "options": ["Before", "After", "During", "Never"],
+      "correct": 1
+    },
+    {
+      "id": 10,
+      "type": "reading",
+      "passage": "我吃饭以后去学校。",
+      "question": "When does the person go to school?",
+      "options": ["Before eating", "After eating", "While eating", "Without eating"],
+      "correct": 1
+    },
+    {
+      "id": 11,
+      "type": "multiple-choice",
+      "question": "What does '虽然...但是...' structure mean?",
+      "options": ["If...then", "Although...but", "Because...so", "Not only...but also"],
+      "correct": 1
+    },
+    {
+      "id": 12,
+      "type": "reading",
+      "passage": "虽然很累，但是我还要学习。",
+      "question": "What will the person do even though tired?",
+      "options": ["Sleep", "Study", "Play", "Rest"],
+      "correct": 1
+    },
+    {
+      "id": 13,
+      "type": "multiple-choice",
+      "question": "What does '还' mean in '还要学习'?",
+      "options": ["Also", "Still/yet", "Never", "Always"],
+      "correct": 1
+    },
+    {
+      "id": 14,
+      "type": "multiple-choice",
+      "question": "What does '如果' mean?",
+      "options": ["If", "Then", "Maybe", "Never"],
+      "correct": 0
+    },
+    {
+      "id": 15,
+      "type": "reading",
+      "passage": "我喜欢读书和看电影。",
+      "question": "What does the person like to do?",
+      "options": ["Read and watch movies", "Only read", "Only watch movies", "Neither"],
+      "correct": 0
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "day": 5,
+  "title": "Day 5 - Food & Daily Life",
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple-choice",
+      "question": "What does '米饭' mean?",
+      "options": ["Noodles", "Rice", "Bread", "Soup"],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple-choice",
+      "question": "How do you say 'water' in Chinese?",
+      "options": ["茶", "水", "奶", "酒"],
+      "correct": 1
+    },
+    {
+      "id": 3,
+      "type": "multiple-choice",
+      "question": "What does '面条' mean?",
+      "options": ["Rice", "Noodles", "Bread", "Dumplings"],
+      "correct": 1
+    },
+    {
+      "id": 4,
+      "type": "multiple-choice",
+      "question": "Which means 'tea'?",
+      "options": ["水", "茶", "奶", "咖啡"],
+      "correct": 1
+    },
+    {
+      "id": 5,
+      "type": "multiple-choice",
+      "question": "What does '苹果' mean?",
+      "options": ["Orange", "Banana", "Apple", "Grape"],
+      "correct": 2
+    },
+    {
+      "id": 6,
+      "type": "multiple-choice",
+      "question": "How do you say 'book' in Chinese?",
+      "options": ["本", "书", "笔", "纸"],
+      "correct": 1
+    },
+    {
+      "id": 7,
+      "type": "reading",
+      "passage": "我早上吃面包和喝牛奶。中午我吃米饭。",
+      "question": "What does the person eat for lunch?",
+      "options": ["Bread", "Noodles", "Rice", "Dumplings"],
+      "correct": 2
+    },
+    {
+      "id": 8,
+      "type": "multiple-choice",
+      "question": "What does '笔' mean?",
+      "options": ["Book", "Pen", "Paper", "Desk"],
+      "correct": 1
+    },
+    {
+      "id": 9,
+      "type": "multiple-choice",
+      "question": "Which means 'computer'?",
+      "options": ["电视", "电话", "电脑", "电影"],
+      "correct": 2
+    },
+    {
+      "id": 10,
+      "type": "multiple-choice",
+      "question": "What does '鸡蛋' mean?",
+      "options": ["Chicken", "Egg", "Fish", "Meat"],
+      "correct": 1
+    },
+    {
+      "id": 11,
+      "type": "multiple-choice",
+      "question": "How do you say 'milk'?",
+      "options": ["水", "茶", "牛奶", "咖啡"],
+      "correct": 2
+    },
+    {
+      "id": 12,
+      "type": "multiple-choice",
+      "question": "What does '学校' mean?",
+      "options": ["Home", "School", "Store", "Park"],
+      "correct": 1
+    },
+    {
+      "id": 13,
+      "type": "multiple-choice",
+      "question": "Which means 'phone'?",
+      "options": ["电脑", "电话", "电视", "电影"],
+      "correct": 1
+    },
+    {
+      "id": 14,
+      "type": "multiple-choice",
+      "question": "What does '房间' mean?",
+      "options": ["House", "Room", "Door", "Window"],
+      "correct": 1
+    },
+    {
+      "id": 15,
+      "type": "multiple-choice",
+      "question": "How do you say 'breakfast'?",
+      "options": ["早饭", "午饭", "晚饭", "夜饭"],
+      "correct": 0
+    }
+  ]
+}

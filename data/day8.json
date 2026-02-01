@@ -1,0 +1,114 @@
+{
+  "day": 8,
+  "title": "Day 8 - Intermediate Grammar",
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple-choice",
+      "question": "What does '了' indicate in '我吃了饭'?",
+      "options": ["Future action", "Completed action", "Ongoing action", "Habitual action"],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple-choice",
+      "question": "Which is a measure word for books?",
+      "options": ["个", "本", "杯", "张"],
+      "correct": 1
+    },
+    {
+      "id": 3,
+      "type": "multiple-choice",
+      "question": "What does '一本书' mean?",
+      "options": ["A book", "Many books", "No books", "Two books"],
+      "correct": 0
+    },
+    {
+      "id": 4,
+      "type": "multiple-choice",
+      "question": "Which measure word is used for people?",
+      "options": ["本", "个", "杯", "张"],
+      "correct": 1
+    },
+    {
+      "id": 5,
+      "type": "reading",
+      "passage": "我昨天去了图书馆。我借了三本书。",
+      "question": "When did the person go to the library?",
+      "options": ["Today", "Yesterday", "Tomorrow", "Last week"],
+      "correct": 1
+    },
+    {
+      "id": 6,
+      "type": "reading",
+      "passage": "我昨天去了图书馆。我借了三本书。",
+      "question": "How many books did they borrow?",
+      "options": ["1", "2", "3", "4"],
+      "correct": 2
+    },
+    {
+      "id": 7,
+      "type": "multiple-choice",
+      "question": "What does '昨天' mean?",
+      "options": ["Today", "Yesterday", "Tomorrow", "Now"],
+      "correct": 1
+    },
+    {
+      "id": 8,
+      "type": "multiple-choice",
+      "question": "Which is the measure word for cups of liquid?",
+      "options": ["个", "本", "杯", "张"],
+      "correct": 2
+    },
+    {
+      "id": 9,
+      "type": "multiple-choice",
+      "question": "What does '很' mean in '很好'?",
+      "options": ["Not", "Very", "Too", "A little"],
+      "correct": 1
+    },
+    {
+      "id": 10,
+      "type": "multiple-choice",
+      "question": "How do you say 'very tall' in Chinese?",
+      "options": ["很矮", "很高", "很大", "很小"],
+      "correct": 1
+    },
+    {
+      "id": 11,
+      "type": "multiple-choice",
+      "question": "What does '漂亮' mean?",
+      "options": ["Ugly", "Beautiful", "Big", "Small"],
+      "correct": 1
+    },
+    {
+      "id": 12,
+      "type": "reading",
+      "passage": "她很漂亮。她也很聪明。",
+      "question": "What are her qualities?",
+      "options": ["Beautiful and smart", "Tall and strong", "Young and old", "Rich and poor"],
+      "correct": 0
+    },
+    {
+      "id": 13,
+      "type": "multiple-choice",
+      "question": "What does '聪明' mean?",
+      "options": ["Stupid", "Smart/clever", "Kind", "Lazy"],
+      "correct": 1
+    },
+    {
+      "id": 14,
+      "type": "multiple-choice",
+      "question": "Which measure word is used for flat objects like paper?",
+      "options": ["个", "本", "杯", "张"],
+      "correct": 3
+    },
+    {
+      "id": 15,
+      "type": "multiple-choice",
+      "question": "What does '图书馆' mean?",
+      "options": ["School", "Library", "Bookstore", "Museum"],
+      "correct": 1
+    }
+  ]
+}

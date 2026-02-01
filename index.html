@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chinese Placement Test - 10 Day Challenge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🇨🇳 Chinese Placement Test</h1>
+            <p class="subtitle">Lynbrook High School - 10 Day Challenge</p>
+        </header>
+
+        <!-- Main Content Area -->
+        <div class="main-content">
+            <!-- Left Sidebar - Day Navigation -->
+            <aside class="sidebar">
+                <h2>Days</h2>
+                <nav class="day-nav">
+                    <button class="day-btn" data-day="1">
+                        <span class="day-number">Day 1</span>
+                        <span class="status-icon" id="status-1">⚪</span>
+                    </button>
+                    <button class="day-btn" data-day="2">
+                        <span class="day-number">Day 2</span>
+                        <span class="status-icon" id="status-2">⚪</span>
+                    </button>
+                    <button class="day-btn" data-day="3">
+                        <span class="day-number">Day 3</span>
+                        <span class="status-icon" id="status-3">⚪</span>
+                    </button>
+                    <button class="day-btn" data-day="4">
+                        <span class="day-number">Day 4</span>
+                        <span class="status-icon" id="status-4">⚪</span>
+                    </button>
+                    <button class="day-btn" data-day="5">
+                        <span class="day-number">Day 5</span>
+                        <span class="status-icon" id="status-5">⚪</span>
+                    </button>
+                    <button class="day-btn" data-day="6">
+                        <span class="day-number">Day 6</span>
+                        <span class="status-icon" id="status-6">⚪</span>
+                    </button>
+                    <button class="day-btn" data-day="7">
+                        <span class="day-number">Day 7</span>
+                        <span class="status-icon" id="status-7">⚪</span>
+                    </button>
+                    <button class="day-btn" data-day="8">
+                        <span class="day-number">Day 8</span>
+                        <span class="status-icon" id="status-8">⚪</span>
+                    </button>
+                    <button class="day-btn" data-day="9">
+                        <span class="day-number">Day 9</span>
+                        <span class="status-icon" id="status-9">⚪</span>
+                    </button>
+                    <button class="day-btn" data-day="10">
+                        <span class="day-number">Day 10</span>
+                        <span class="status-icon" id="status-10">⚪</span>
+                    </button>
+                </nav>
+                <div class="progress-summary">
+                    <p>Progress: <span id="progress-text">0/10</span></p>
+                </div>
+            </aside>
+
+            <!-- Right Content Area - Questions -->
+            <main class="content-area">
+                <div id="welcome-screen" class="welcome">
+                    <h2>Welcome to the Chinese Placement Test!</h2>
+                    <p>This 10-day challenge will help assess your Chinese language proficiency.</p>
+                    <ul>
+                        <li>Select a day from the sidebar to begin</li>
+                        <li>Answer all questions in each day's test</li>
+                        <li>Click "Mark Complete" when you finish a day</li>
+                        <li>Your progress is saved automatically</li>
+                    </ul>
+                    <p class="encouragement">Good luck! 加油! 🎉</p>
+                </div>
+
+                <div id="test-screen" class="test-container" style="display: none;">
+                    <div class="test-header">
+                        <h2 id="test-title">Day 1 - Basic Chinese</h2>
+                        <button id="mark-complete-btn" class="mark-complete-btn">Mark Complete ✅</button>
+                    </div>
+
+                    <div id="questions-container" class="questions-container">
+                        <!-- Questions will be loaded here dynamically -->
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Developed by purple11777 | <a href="https://github.com/purple11777/chinese-placement-test" target="_blank">GitHub</a></p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

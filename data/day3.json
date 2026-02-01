@@ -1,0 +1,113 @@
+{
+  "day": 3,
+  "title": "Day 3 - Common Verbs & Actions",
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple-choice",
+      "question": "What does '是' mean?",
+      "options": ["Have", "Is/am/are", "Go", "Come"],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple-choice",
+      "question": "How do you say 'to have' in Chinese?",
+      "options": ["是", "有", "去", "来"],
+      "correct": 1
+    },
+    {
+      "id": 3,
+      "type": "multiple-choice",
+      "question": "What does '去' mean?",
+      "options": ["Come", "Go", "Return", "Stay"],
+      "correct": 1
+    },
+    {
+      "id": 4,
+      "type": "multiple-choice",
+      "question": "Which verb means 'to come'?",
+      "options": ["去", "来", "走", "跑"],
+      "correct": 1
+    },
+    {
+      "id": 5,
+      "type": "multiple-choice",
+      "question": "What does '做' mean?",
+      "options": ["Say", "Do/make", "See", "Want"],
+      "correct": 1
+    },
+    {
+      "id": 6,
+      "type": "reading",
+      "passage": "我去学校。我有很多朋友。",
+      "question": "Where does the person go?",
+      "options": ["Home", "School", "Work", "Store"],
+      "correct": 1
+    },
+    {
+      "id": 7,
+      "type": "multiple-choice",
+      "question": "How do you say 'to want' in Chinese?",
+      "options": ["要", "用", "买", "卖"],
+      "correct": 0
+    },
+    {
+      "id": 8,
+      "type": "multiple-choice",
+      "question": "What does '吃' mean?",
+      "options": ["Drink", "Eat", "Sleep", "Study"],
+      "correct": 1
+    },
+    {
+      "id": 9,
+      "type": "multiple-choice",
+      "question": "Which means 'to drink'?",
+      "options": ["吃", "喝", "看", "听"],
+      "correct": 1
+    },
+    {
+      "id": 10,
+      "type": "multiple-choice",
+      "question": "What does '看' mean?",
+      "options": ["Listen", "Read/watch", "Write", "Speak"],
+      "correct": 1
+    },
+    {
+      "id": 11,
+      "type": "multiple-choice",
+      "question": "How do you say 'to speak' in Chinese?",
+      "options": ["听", "写", "说", "读"],
+      "correct": 2
+    },
+    {
+      "id": 12,
+      "type": "multiple-choice",
+      "question": "What does '学习' mean?",
+      "options": ["Play", "Work", "Study", "Rest"],
+      "correct": 2
+    },
+    {
+      "id": 13,
+      "type": "reading",
+      "passage": "他是学生。他每天学习中文。",
+      "question": "What does he study?",
+      "options": ["English", "Math", "Chinese", "Science"],
+      "correct": 2
+    },
+    {
+      "id": 14,
+      "type": "multiple-choice",
+      "question": "Which means 'to write'?",
+      "options": ["说", "听", "写", "读"],
+      "correct": 2
+    },
+    {
+      "id": 15,
+      "type": "multiple-choice",
+      "question": "What does '睡觉' mean?",
+      "options": ["Wake up", "Sleep", "Dream", "Rest"],
+      "correct": 1
+    }
+  ]
+}

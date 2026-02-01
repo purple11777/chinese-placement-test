@@ -1,0 +1,110 @@
+{
+  "day": 1,
+  "title": "Day 1 - Basic Greetings & Characters",
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple-choice",
+      "question": "What does '你好' mean?",
+      "options": ["Goodbye", "Hello", "Thank you", "Sorry"],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple-choice",
+      "question": "Which character means 'person'?",
+      "options": ["人", "入", "八", "个"],
+      "correct": 0
+    },
+    {
+      "id": 3,
+      "type": "multiple-choice",
+      "question": "How do you say 'goodbye' in Chinese?",
+      "options": ["你好", "再见", "谢谢", "对不起"],
+      "correct": 1
+    },
+    {
+      "id": 4,
+      "type": "multiple-choice",
+      "question": "What does '谢谢' mean?",
+      "options": ["Hello", "Goodbye", "Thank you", "Please"],
+      "correct": 2
+    },
+    {
+      "id": 5,
+      "type": "multiple-choice",
+      "question": "Which number is '五'?",
+      "options": ["3", "4", "5", "6"],
+      "correct": 2
+    },
+    {
+      "id": 6,
+      "type": "multiple-choice",
+      "question": "What is the character for 'big'?",
+      "options": ["小", "大", "中", "多"],
+      "correct": 1
+    },
+    {
+      "id": 7,
+      "type": "multiple-choice",
+      "question": "How do you write '10' in Chinese?",
+      "options": ["九", "十", "八", "七"],
+      "correct": 1
+    },
+    {
+      "id": 8,
+      "type": "multiple-choice",
+      "question": "What does '小' mean?",
+      "options": ["Big", "Small", "Medium", "Many"],
+      "correct": 1
+    },
+    {
+      "id": 9,
+      "type": "multiple-choice",
+      "question": "Which is the correct pinyin for '中国'?",
+      "options": ["Zhōnggúo", "Zhōngguó", "Zhònggúo", "Zōngguó"],
+      "correct": 1
+    },
+    {
+      "id": 10,
+      "type": "multiple-choice",
+      "question": "What does '不客气' mean?",
+      "options": ["Thank you", "You're welcome", "Excuse me", "I'm sorry"],
+      "correct": 1
+    },
+    {
+      "id": 11,
+      "type": "writing",
+      "question": "Write the pinyin for '你好' (without tone marks):",
+      "answer": "nihao"
+    },
+    {
+      "id": 12,
+      "type": "multiple-choice",
+      "question": "Which number is '一'?",
+      "options": ["1", "2", "3", "4"],
+      "correct": 0
+    },
+    {
+      "id": 13,
+      "type": "multiple-choice",
+      "question": "What does '中' mean?",
+      "options": ["Left", "Right", "Middle", "Outside"],
+      "correct": 2
+    },
+    {
+      "id": 14,
+      "type": "multiple-choice",
+      "question": "How do you say 'please' in Chinese?",
+      "options": ["谢谢", "请", "对", "好"],
+      "correct": 1
+    },
+    {
+      "id": 15,
+      "type": "multiple-choice",
+      "question": "What is '三' in numbers?",
+      "options": ["1", "2", "3", "4"],
+      "correct": 2
+    }
+  ]
+}

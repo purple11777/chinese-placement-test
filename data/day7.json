@@ -1,0 +1,120 @@
+{
+  "day": 7,
+  "title": "Day 7 - Reading Comprehension",
+  "questions": [
+    {
+      "id": 1,
+      "type": "reading",
+      "passage": "我叫李明。我是中国人。我在美国学习英语。我有一个哥哥，他也在美国。我们都喜欢美国。",
+      "question": "Where is 李明 studying?",
+      "options": ["China", "America", "England", "Canada"],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "type": "reading",
+      "passage": "我叫李明。我是中国人。我在美国学习英语。我有一个哥哥，他也在美国。我们都喜欢美国。",
+      "question": "What is 李明 studying?",
+      "options": ["Chinese", "English", "Math", "Science"],
+      "correct": 1
+    },
+    {
+      "id": 3,
+      "type": "reading",
+      "passage": "我叫李明。我是中国人。我在美国学习英语。我有一个哥哥，他也在美国。我们都喜欢美国。",
+      "question": "Who else is in America?",
+      "options": ["His sister", "His brother", "His parents", "His friend"],
+      "correct": 1
+    },
+    {
+      "id": 4,
+      "type": "reading",
+      "passage": "今天是星期一。小红早上七点起床。她八点去学校。下午四点回家。晚上她做作业。",
+      "question": "What time does 小红 wake up?",
+      "options": ["6:00", "7:00", "8:00", "9:00"],
+      "correct": 1
+    },
+    {
+      "id": 5,
+      "type": "reading",
+      "passage": "今天是星期一。小红早上七点起床。她八点去学校。下午四点回家。晚上她做作业。",
+      "question": "What does 小红 do in the evening?",
+      "options": ["Watch TV", "Do homework", "Play games", "Sleep"],
+      "correct": 1
+    },
+    {
+      "id": 6,
+      "type": "multiple-choice",
+      "question": "What does '起床' mean?",
+      "options": ["Go to sleep", "Wake up/get up", "Go to school", "Go home"],
+      "correct": 1
+    },
+    {
+      "id": 7,
+      "type": "reading",
+      "passage": "我的朋友叫王明。他很喜欢运动。他每天打篮球。他也喜欢游泳。",
+      "question": "What sport does 王明 play every day?",
+      "options": ["Soccer", "Basketball", "Tennis", "Swimming"],
+      "correct": 1
+    },
+    {
+      "id": 8,
+      "type": "reading",
+      "passage": "我的朋友叫王明。他很喜欢运动。他每天打篮球。他也喜欢游泳。",
+      "question": "What else does 王明 like?",
+      "options": ["Reading", "Swimming", "Cooking", "Singing"],
+      "correct": 1
+    },
+    {
+      "id": 9,
+      "type": "multiple-choice",
+      "question": "What does '运动' mean?",
+      "options": ["Music", "Sports/exercise", "Study", "Food"],
+      "correct": 1
+    },
+    {
+      "id": 10,
+      "type": "reading",
+      "passage": "我家有四个人：爸爸、妈妈、妹妹和我。我爸爸是医生。我妈妈是老师。我和妹妹都是学生。",
+      "question": "How many people are in the family?",
+      "options": ["3", "4", "5", "6"],
+      "correct": 1
+    },
+    {
+      "id": 11,
+      "type": "reading",
+      "passage": "我家有四个人：爸爸、妈妈、妹妹和我。我爸爸是医生。我妈妈是老师。我和妹妹都是学生。",
+      "question": "What is the father's job?",
+      "options": ["Teacher", "Doctor", "Student", "Driver"],
+      "correct": 1
+    },
+    {
+      "id": 12,
+      "type": "reading",
+      "passage": "我家有四个人：爸爸、妈妈、妹妹和我。我爸爸是医生。我妈妈是老师。我和妹妹都是学生。",
+      "question": "What is the mother's job?",
+      "options": ["Doctor", "Teacher", "Student", "Nurse"],
+      "correct": 1
+    },
+    {
+      "id": 13,
+      "type": "multiple-choice",
+      "question": "What does '医生' mean?",
+      "options": ["Teacher", "Student", "Doctor", "Nurse"],
+      "correct": 2
+    },
+    {
+      "id": 14,
+      "type": "multiple-choice",
+      "question": "What does '老师' mean?",
+      "options": ["Student", "Teacher", "Doctor", "Parent"],
+      "correct": 1
+    },
+    {
+      "id": 15,
+      "type": "writing",
+      "question": "Write the pinyin for '学生' (without tone marks):",
+      "answer": "xuesheng"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "day": 6,
+  "title": "Day 6 - Grammar Fundamentals",
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple-choice",
+      "question": "What does '什么' mean?",
+      "options": ["Who", "What", "Where", "When"],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple-choice",
+      "question": "How do you say 'where' in Chinese?",
+      "options": ["什么", "谁", "哪里", "怎么"],
+      "correct": 2
+    },
+    {
+      "id": 3,
+      "type": "multiple-choice",
+      "question": "What does '谁' mean?",
+      "options": ["What", "Who", "When", "Why"],
+      "correct": 1
+    },
+    {
+      "id": 4,
+      "type": "multiple-choice",
+      "question": "Which word means 'how'?",
+      "options": ["什么", "哪里", "怎么", "为什么"],
+      "correct": 2
+    },
+    {
+      "id": 5,
+      "type": "multiple-choice",
+      "question": "What does '不' mean in a sentence?",
+      "options": ["Yes", "No/not", "Maybe", "Also"],
+      "correct": 1
+    },
+    {
+      "id": 6,
+      "type": "reading",
+      "passage": "他不是老师。他是学生。",
+      "question": "What is he?",
+      "options": ["Teacher", "Student", "Doctor", "Driver"],
+      "correct": 1
+    },
+    {
+      "id": 7,
+      "type": "multiple-choice",
+      "question": "What does '没有' mean?",
+      "options": ["Have", "Don't have", "Want", "Don't want"],
+      "correct": 1
+    },
+    {
+      "id": 8,
+      "type": "multiple-choice",
+      "question": "In the sentence '我吃饭', what is the word order?",
+      "options": ["Object-Verb-Subject", "Subject-Verb-Object", "Verb-Subject-Object", "Subject-Object-Verb"],
+      "correct": 1
+    },
+    {
+      "id": 9,
+      "type": "multiple-choice",
+      "question": "What does '吗' at the end of a sentence indicate?",
+      "options": ["Statement", "Question", "Command", "Exclamation"],
+      "correct": 1
+    },
+    {
+      "id": 10,
+      "type": "multiple-choice",
+      "question": "How do you say 'why' in Chinese?",
+      "options": ["什么", "怎么", "为什么", "哪里"],
+      "correct": 2
+    },
+    {
+      "id": 11,
+      "type": "reading",
+      "passage": "你是学生吗？",
+      "question": "What type of sentence is this?",
+      "options": ["Statement", "Question", "Command", "Exclamation"],
+      "correct": 1
+    },
+    {
+      "id": 12,
+      "type": "multiple-choice",
+      "question": "What does '也' mean?",
+      "options": ["Not", "Very", "Also/too", "Only"],
+      "correct": 2
+    },
+    {
+      "id": 13,
+      "type": "multiple-choice",
+      "question": "Which means 'when'?",
+      "options": ["什么时候", "什么地方", "什么人", "什么东西"],
+      "correct": 0
+    },
+    {
+      "id": 14,
+      "type": "multiple-choice",
+      "question": "What does '都' mean?",
+      "options": ["Not", "All/both", "Some", "None"],
+      "correct": 1
+    },
+    {
+      "id": 15,
+      "type": "reading",
+      "passage": "我和他都是学生。",
+      "question": "What are both of them?",
+      "options": ["Teachers", "Students", "Doctors", "Workers"],
+      "correct": 1
+    }
+  ]
+}

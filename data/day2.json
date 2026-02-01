@@ -1,0 +1,111 @@
+{
+  "day": 2,
+  "title": "Day 2 - Personal Introduction & Family",
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple-choice",
+      "question": "What does '我' mean?",
+      "options": ["You", "I/me", "He", "She"],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple-choice",
+      "question": "How do you say 'father' in Chinese?",
+      "options": ["妈妈", "爸爸", "哥哥", "弟弟"],
+      "correct": 1
+    },
+    {
+      "id": 3,
+      "type": "multiple-choice",
+      "question": "What does '你' mean?",
+      "options": ["I", "You", "He", "We"],
+      "correct": 1
+    },
+    {
+      "id": 4,
+      "type": "multiple-choice",
+      "question": "Which means 'mother'?",
+      "options": ["爸爸", "妈妈", "姐姐", "妹妹"],
+      "correct": 1
+    },
+    {
+      "id": 5,
+      "type": "multiple-choice",
+      "question": "What is '他' in English?",
+      "options": ["She", "He", "They", "It"],
+      "correct": 1
+    },
+    {
+      "id": 6,
+      "type": "multiple-choice",
+      "question": "How do you say 'older brother'?",
+      "options": ["弟弟", "哥哥", "姐姐", "妹妹"],
+      "correct": 1
+    },
+    {
+      "id": 7,
+      "type": "multiple-choice",
+      "question": "What does '她' mean?",
+      "options": ["He", "She", "You", "I"],
+      "correct": 1
+    },
+    {
+      "id": 8,
+      "type": "multiple-choice",
+      "question": "Which means 'older sister'?",
+      "options": ["妹妹", "弟弟", "姐姐", "哥哥"],
+      "correct": 2
+    },
+    {
+      "id": 9,
+      "type": "multiple-choice",
+      "question": "What does '我叫...' mean?",
+      "options": ["I am...", "My name is...", "I like...", "I want..."],
+      "correct": 1
+    },
+    {
+      "id": 10,
+      "type": "multiple-choice",
+      "question": "How do you say 'younger brother'?",
+      "options": ["哥哥", "弟弟", "姐姐", "妹妹"],
+      "correct": 1
+    },
+    {
+      "id": 11,
+      "type": "reading",
+      "passage": "我叫小明。我有一个哥哥和一个妹妹。",
+      "question": "How many siblings does 小明 have?",
+      "options": ["1", "2", "3", "None"],
+      "correct": 1
+    },
+    {
+      "id": 12,
+      "type": "multiple-choice",
+      "question": "What does '名字' mean?",
+      "options": ["Age", "Name", "Address", "School"],
+      "correct": 1
+    },
+    {
+      "id": 13,
+      "type": "multiple-choice",
+      "question": "Which means 'younger sister'?",
+      "options": ["姐姐", "妹妹", "哥哥", "弟弟"],
+      "correct": 1
+    },
+    {
+      "id": 14,
+      "type": "multiple-choice",
+      "question": "What does '家' mean?",
+      "options": ["School", "Home/Family", "Work", "Street"],
+      "correct": 1
+    },
+    {
+      "id": 15,
+      "type": "writing",
+      "question": "Write the pinyin for '我' (without tone marks):",
+      "answer": "wo"
+    }
+  ]
+}

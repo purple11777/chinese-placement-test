@@ -1,0 +1,111 @@
+{
+  "day": 4,
+  "title": "Day 4 - Numbers & Time",
+  "questions": [
+    {
+      "id": 1,
+      "type": "multiple-choice",
+      "question": "What is '二十' in numbers?",
+      "options": ["12", "20", "22", "30"],
+      "correct": 1
+    },
+    {
+      "id": 2,
+      "type": "multiple-choice",
+      "question": "How do you say '15' in Chinese?",
+      "options": ["十五", "五十", "十四", "四十"],
+      "correct": 0
+    },
+    {
+      "id": 3,
+      "type": "multiple-choice",
+      "question": "What does '几点' mean?",
+      "options": ["How many", "What time", "Which day", "How much"],
+      "correct": 1
+    },
+    {
+      "id": 4,
+      "type": "multiple-choice",
+      "question": "How do you say 'Monday' in Chinese?",
+      "options": ["星期一", "星期二", "星期天", "星期五"],
+      "correct": 0
+    },
+    {
+      "id": 5,
+      "type": "multiple-choice",
+      "question": "What is '五十' in numbers?",
+      "options": ["15", "50", "55", "5"],
+      "correct": 1
+    },
+    {
+      "id": 6,
+      "type": "multiple-choice",
+      "question": "Which means 'Sunday'?",
+      "options": ["星期一", "星期六", "星期天", "星期五"],
+      "correct": 2
+    },
+    {
+      "id": 7,
+      "type": "multiple-choice",
+      "question": "What does '今天' mean?",
+      "options": ["Yesterday", "Today", "Tomorrow", "Now"],
+      "correct": 1
+    },
+    {
+      "id": 8,
+      "type": "multiple-choice",
+      "question": "How do you write '100' in Chinese?",
+      "options": ["十", "百", "千", "万"],
+      "correct": 1
+    },
+    {
+      "id": 9,
+      "type": "multiple-choice",
+      "question": "What does '明天' mean?",
+      "options": ["Yesterday", "Today", "Tomorrow", "This week"],
+      "correct": 2
+    },
+    {
+      "id": 10,
+      "type": "reading",
+      "passage": "今天是星期三。明天是星期四。",
+      "question": "What day is tomorrow?",
+      "options": ["Monday", "Wednesday", "Thursday", "Friday"],
+      "correct": 2
+    },
+    {
+      "id": 11,
+      "type": "multiple-choice",
+      "question": "How do you say 'Friday'?",
+      "options": ["星期四", "星期五", "星期六", "星期天"],
+      "correct": 1
+    },
+    {
+      "id": 12,
+      "type": "multiple-choice",
+      "question": "What is '三十' in numbers?",
+      "options": ["13", "30", "33", "23"],
+      "correct": 1
+    },
+    {
+      "id": 13,
+      "type": "multiple-choice",
+      "question": "What does '现在' mean?",
+      "options": ["Later", "Before", "Now", "Soon"],
+      "correct": 2
+    },
+    {
+      "id": 14,
+      "type": "multiple-choice",
+      "question": "How do you say 'Saturday'?",
+      "options": ["星期五", "星期六", "星期天", "星期一"],
+      "correct": 1
+    },
+    {
+      "id": 15,
+      "type": "writing",
+      "question": "Write '25' in Chinese characters:",
+      "answer": "二十五"
+    }
+  ]
+}
