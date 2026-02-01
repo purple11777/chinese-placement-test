@@ -208,6 +208,11 @@ body {
     font-size: 1.75rem;
 }
 
+.test-actions {
+    display: flex;
+    gap: 1rem;
+}
+
 .mark-complete-btn {
     padding: 0.75rem 1.5rem;
     background: #28a745;
@@ -230,6 +235,44 @@ body {
     background: #6c757d;
     cursor: not-allowed;
     transform: none;
+}
+
+.reset-day-btn {
+    padding: 0.75rem 1.5rem;
+    background: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reset-day-btn:hover {
+    background: #c82333;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+}
+
+.reset-all-btn {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    background: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reset-all-btn:hover {
+    background: #5a6268;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(108, 117, 125, 0.3);
 }
 
 /* Questions Container */
@@ -370,7 +413,13 @@ body {
         align-items: flex-start;
     }
 
-    .mark-complete-btn {
+    .test-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .mark-complete-btn,
+    .reset-day-btn {
         width: 100%;
     }
 }

@@ -69,6 +69,12 @@ function attachEventListeners() {
 
     // Mark complete button
     document.getElementById('mark-complete-btn').addEventListener('click', markDayComplete);
+
+    // Reset day button
+    document.getElementById('reset-day-btn').addEventListener('click', resetCurrentDay);
+
+    // Reset all button
+    document.getElementById('reset-all-btn').addEventListener('click', resetAllProgress);
 }
 
 // Load a specific day's test
@@ -187,6 +193,46 @@ function markDayComplete() {
             }, 500);
         } else {
             alert('Congratulations! You have completed all 10 days! 🎉');
+        }
+    }
+}
+
+// Reset current day
+function resetCurrentDay() {
+    if (currentDay) {
+        if (confirm(`Are you sure you want to reset Day ${currentDay}? This will mark it as "Not Started".`)) {
+            dayStatuses[`day${currentDay}`] = 'not-started';
+            saveProgress();
+            updateAllStatuses();
+            updateProgressSummary();
+
+            alert(`Day ${currentDay} has been reset!`);
+
+            // Reload the current day
+            loadDay(currentDay);
+        }
+    }
+}
+
+// Reset all progress
+function resetAllProgress() {
+    if (confirm('Are you sure you want to reset ALL progress? This will reset all 10 days to "Not Started".')) {
+        if (confirm('This action cannot be undone. Are you absolutely sure?')) {
+            // Reset all days
+            for (let i = 1; i <= 10; i++) {
+                dayStatuses[`day${i}`] = 'not-started';
+            }
+            saveProgress();
+            updateAllStatuses();
+            updateProgressSummary();
+
+            // Return to welcome screen
+            document.getElementById('welcome-screen').style.display = 'block';
+            document.getElementById('test-screen').style.display = 'none';
+            document.querySelectorAll('.day-btn').forEach(btn => btn.classList.remove('active'));
+            currentDay = null;
+
+            alert('All progress has been reset!');
         }
     }
 }

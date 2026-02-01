@@ -4,8 +4,11 @@ A web-based **Level 4** Chinese language placement test application for Lynbrook
 
 ## 🌐 Live Demo
 
-**GitHub Repository:** https://github.com/purple11777/chinese-placement-test
-**Live Website:** https://purple11777.github.io/chinese-placement-test
+**Important URLs:**
+- **Code Repository (GitHub.com)**: https://github.com/purple11777/chinese-placement-test
+- **Live Website (GitHub Pages)**: https://purple11777.github.io/chinese-placement-test
+
+Note: The repository is hosted on **github.com** (where you view/edit the code), while the live application runs on **github.io** (GitHub's free website hosting service).
 
 ## 📋 Overview
 

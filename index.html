@@ -63,6 +63,7 @@
                 </nav>
                 <div class="progress-summary">
                     <p>Progress: <span id="progress-text">0/10</span></p>
+                    <button id="reset-all-btn" class="reset-all-btn">Reset All Progress</button>
                 </div>
             </aside>
 
@@ -83,7 +84,10 @@
                 <div id="test-screen" class="test-container" style="display: none;">
                     <div class="test-header">
                         <h2 id="test-title">Day 1 - Basic Chinese</h2>
-                        <button id="mark-complete-btn" class="mark-complete-btn">Mark Complete ✅</button>
+                        <div class="test-actions">
+                            <button id="reset-day-btn" class="reset-day-btn">Reset Day 🔄</button>
+                            <button id="mark-complete-btn" class="mark-complete-btn">Mark Complete ✅</button>
+                        </div>
                     </div>
 
                     <div id="questions-container" class="questions-container">
